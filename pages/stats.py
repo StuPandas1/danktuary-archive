@@ -91,19 +91,66 @@ def recently_played(stats, d):
     return t
 
 @st.cache_data(show_spinner=False)
+def _days(n):
+    n = int(n)
+    return f"{n} day{'' if abs(n) == 1 else 's'}"
+
+
 def bustout_table(stats, d, today):
     b = stats.copy()
     b["Days"] = (today - b["Last_Played"]).dt.days
-    score = b["Days"] * (b["Times_Played"] ** times_played_mult)
-    top = score.max()
+
+    CONFIDENCE_K = 3  # higher = trust the gap estimate less for songs with few plays
+
+    # Debut = first appearance in the filtered data
+    debut = b["Title"].map(d.groupby("Title")["Date"].min())
+
+    # Frequency: plays / distinct shows since debut
+    show_dates = np.sort(d.drop_duplicates(["Date", "Location"])["Date"].values)
+    sets_since = len(show_dates) - np.searchsorted(
+        show_dates, debut.values.astype("datetime64[ns]"), side="left"
+    )
+    freq = np.round((b["Times_Played"].values / sets_since) * 100, 1)
+
+    # Average gap between plays, in days (NaN if only played once)
+    span = (b["Last_Played"] - debut).dt.days
+    gap = (span / (b["Times_Played"] - 1).where(b["Times_Played"] > 1)).round()
+
+    # Next expected date, and how many days ago that was (negative = in the future)
+    next_date = b["Last_Played"] + pd.to_timedelta(gap, unit="D")
+    days_ago = b["Days"] - gap
+
+    next_str = [
+        "N/A - Only Played Once" if pd.isna(a) else f"{dt:%m/%d/%Y} ({_days(a)} ago)"
+        for dt, a in zip(next_date, days_ago)
+    ]
+    last_str = b["Last_Played"].dt.strftime("%m/%d/%Y")
+    times_str = [f"{int(t)} ({f}%)" for t, f in zip(b["Times_Played"], freq)]
+
+    # Overdue score: lateness (absolute x relative) * confidence * play-count weight
+    lateness = (b["Days"] - gap).clip(lower=0)        # days past expected; 0 if not yet due
+    relative = b["Days"] / gap.clip(lower=1)          # how many "gaps" have elapsed
+    intervals = b["Times_Played"] - 1
+    confidence = intervals / (intervals + CONFIDENCE_K)
+
+    raw = (np.sqrt(lateness * relative)
+        * confidence
+        * (b["Times_Played"] ** times_played_mult)).fillna(0)   # single-play songs -> 0
+    top = raw.max()
+    score_pct = ((raw / top) * 100).round(1) if top else pd.Series(0.0, index=b.index)
+
     locs = d.sort_values("Date").groupby("Title")["Location"].last()
     return pd.DataFrame({
         "Title": b["Title"],
-        "Days Since": b["Days"].astype(int),
-        "Last Played": b["Last_Played"].dt.strftime("%m/%d/%Y"),
-        "Times Played": b["Times_Played"],
-        "Overdue Score": round((score / top) * 100, 1) if top else 0.0,
+        "Times Played": times_str,
+        "First Played": debut.dt.strftime("%m/%d/%Y"),
+        "Last Played": last_str,
+        "Next Expected": next_str,
+        "Overdue Score": score_pct,
         "Last Location": b["Title"].map(locs),
+        # numeric helpers for sorting, dropped before display
+        "_days": b["Days"],
+        "_overdue": days_ago,
     })
 
 @st.cache_data(show_spinner=False)
@@ -263,9 +310,13 @@ def stat_bustout(_t_df, _t_stats):
     if b_stats.empty:
         dank_hex("No songs match")
         return
-    sort = st.radio("Sort by:", ["Score", "Days Since"], horizontal=True, key="stats_bust_sort")
+
+    sort_cols = {"Score": "Overdue Score", "Days Since": "_days", "Next Expected": "_overdue"}
+    sort = st.radio("Sort by:", list(sort_cols), horizontal=True, key="stats_bust_sort")
+
     table = bustout_table(b_stats, b_df, today_naive)
-    table = (table.sort_values("Overdue Score" if sort == "Score" else "Days Since", ascending=False)
+    table = (table.sort_values(sort_cols[sort], ascending=False, na_position="last")
+             .drop(columns=["_days", "_overdue"])
              .reset_index(drop=True))
     click_table(ranked(table), key="tbl_bust", song_cols=("Title",),
                 show_cols={"Last Played": "Last Location"}, song_goto=SONG_PAGE, show_goto=SHOW_PAGE)

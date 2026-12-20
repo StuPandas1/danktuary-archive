@@ -1,55 +1,31 @@
 [
   {
-    "identifier": "deadweight-2026-11-18-danktuary-studios",
-    "date": "2026-11-18",
+    "identifier": "deadweight-2026-11-21-danktuary-studios",
+    "date": "2026-11-21",
     "location": "Danktuary Studios",
     "files": [
       {
-        "filename": "01_ Shakedown Street _ Takin' Care of Business.mp3",
-        "title": "Takin' Care Of Business"
-      },
-      {
-        "filename": "02_ Jack Straw.mp3",
-        "title": "Jack Straw"
-      },
-      {
-        "filename": "03_ The Shape I'm In.mp3",
-        "title": "The Shape I'm In"
-      },
-      {
-        "filename": "04_ The Shape I'm In (2).mp3",
-        "title": "The Shape I'm In (2)"
-      },
-      {
-        "filename": "05_ Truckin.mp3",
-        "title": "Truckin"
-      },
-      {
-        "filename": "06_ Truckin _ Stuck Inside of Mobile _ Bird Song.mp3",
-        "title": "Bird Song"
-      },
-      {
-        "filename": "07_ Brown Eyed Women.mp3",
+        "filename": "01_ Brown Eyed Women.mp3",
         "title": "Brown Eyed Women"
       },
       {
-        "filename": "08_ Dixie Chicken.mp3",
-        "title": "Dixie Chicken"
+        "filename": "02_ The Shape I'm In.mp3",
+        "title": "The Shape I'm In"
       },
       {
-        "filename": "09_ Candyman.mp3",
-        "title": "Candyman"
+        "filename": "03_ Truckin _ Stuck Inside Of Mobile _ Bird Song.mp3",
+        "title": "Bird Song"
       },
       {
-        "filename": "10_ Lovelight _ Franklin's Tower.mp3",
-        "title": "Franklin's Tower"
+        "filename": "04_ Dire Wolf _ Cleveland.mp3",
+        "title": "Look Out Cleveland"
       },
       {
-        "filename": "11_ Brizel Song.mp3",
-        "title": "Brizel Song"
+        "filename": "05_ Scarlet Fire.mp3",
+        "title": "Fire On The Mountain"
       },
       {
-        "filename": "12_ Midnight Moonlight.mp3",
+        "filename": "06_ Midnight Moonlight.mp3",
         "title": "Midnight Moonlight"
       }
     ]
