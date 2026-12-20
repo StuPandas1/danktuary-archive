@@ -8,7 +8,7 @@ from shared import (  # type: ignore
     load_data, build_filtered, find_closers, parse_duration, dank_theme, dank_footer, dank_sign,
     force_columns_horizontal, dank_chart, dank_hex, dank_callout, page_menu, dank_header,
     ranked_table, linked_table, click_table, sync_url, url_from_browser, slug_to_show,
-    clean_title, times_played_mult, dead_weight_artists, dead_weight_year,
+    clean_title, dead_weight_artists, dead_weight_year,
 )
 
 st.set_page_config(page_title="DankApp | Stats", page_icon="static/icon.png", layout="wide")
@@ -41,66 +41,16 @@ today_naive = pd.Timestamp.now(tz=ZoneInfo("America/New_York")).tz_localize(None
 # CACHED HELPERS
 # -------------------------
 
-@st.cache_data(show_spinner=False)
-def most_played_table(stats, d):
-    t = (
-        stats.sort_values("Times_Played", ascending=False)
-        .assign(
-            First_Played=lambda x: x["First_Played"].dt.strftime("%m/%d/%Y"),
-            Last_Played=lambda x: x["Last_Played"].dt.strftime("%m/%d/%Y"),
-        )[["Title", "Times_Played", "First_Played", "Last_Played"]]
-        .rename(columns={"Times_Played": "Times Played", "First_Played": "First Played",
-                         "Last_Played": "Last Played"})
-        .reset_index(drop=True)
-    )
-    locs = d.sort_values("Date").groupby("Title")["Location"].agg(["first", "last"])
-    t["First Location"] = t["Title"].map(locs["first"])
-    t["Last Location"] = t["Title"].map(locs["last"])
-    t.insert(0, "Rank", range(1, len(t) + 1))
-    return t
-
-@st.cache_data(show_spinner=False)
-def most_played_in_year(d, year):
-    y = d[d["Date"].dt.year == year].sort_values("Date")
-    if y.empty:
-        return y
-    return (
-        y.groupby("Title")
-        .agg(Plays=("Title", "size"), Last=("Date", "max"), Last_Location=("Location", "last"))
-        .reset_index()
-        .sort_values(["Plays", "Title"], ascending=[False, True])
-        .assign(Last=lambda x: x["Last"].dt.strftime("%m/%d/%Y"))
-        .rename(columns={"Plays": "Times Played", "Last": "Last Played", "Last_Location": "Last Location"})
-        .reset_index(drop=True)
-    )
-
-@st.cache_data(show_spinner=False)
-def recently_played(stats, d):
-    latest = (d.sort_values(["Date", "Track Number"]).groupby("Title")
-              .last().reset_index()[["Title", "Location"]])
-    t = (
-        stats.merge(latest, on="Title", how="left")
-        .sort_values(["Last_Played", "Title"], ascending=[False, True])
-        .assign(Last_Played=lambda x: x["Last_Played"].dt.strftime("%m/%d/%Y"))
-        .rename(columns={"Last_Played": "Last Played", "Times_Played": "Total Plays",
-                         "Location": "Last Location"})
-        [["Title", "Last Played", "Total Plays", "Last Location"]]
-        .reset_index(drop=True)
-    )
-    t.insert(0, "Rank", range(1, len(t) + 1))          # rank always means "how recent"
-    return t
-
-@st.cache_data(show_spinner=False)
 def _days(n):
     n = int(n)
     return f"{n} day{'' if abs(n) == 1 else 's'}"
 
+def _num(x, nd=1):
+    return f"{x:.{nd}f}".rstrip("0").rstrip(".")   # 8.0 -> "8", 8.30 -> "8.3"
 
 def bustout_table(stats, d, today):
     b = stats.copy()
     b["Days"] = (today - b["Last_Played"]).dt.days
-
-    CONFIDENCE_K = 3  # higher = trust the gap estimate less for songs with few plays
 
     # Debut = first appearance in the filtered data
     debut = b["Title"].map(d.groupby("Title")["Date"].min())
@@ -125,17 +75,12 @@ def bustout_table(stats, d, today):
         for dt, a in zip(next_date, days_ago)
     ]
     last_str = b["Last_Played"].dt.strftime("%m/%d/%Y")
-    times_str = [f"{int(t)} ({f}%)" for t, f in zip(b["Times_Played"], freq)]
+    times_str = [f"{int(t)} ({_num(f)}%)" for t, f in zip(b["Times_Played"], freq)]
 
-    # Overdue score: lateness (absolute x relative) * confidence * play-count weight
-    lateness = (b["Days"] - gap).clip(lower=0)        # days past expected; 0 if not yet due
-    relative = b["Days"] / gap.clip(lower=1)          # how many "gaps" have elapsed
+    # Overdue score: surprise (-log probability) of the current gap, given the song's history
     intervals = b["Times_Played"] - 1
-    confidence = intervals / (intervals + CONFIDENCE_K)
-
-    raw = (np.sqrt(lateness * relative)
-        * confidence
-        * (b["Times_Played"] ** times_played_mult)).fillna(0)   # single-play songs -> 0
+    span_days = ((b["Last_Played"] - debut).dt.days).clip(lower=1)  # avoid divide-by-zero on same-day plays
+    raw = intervals * np.log1p(b["Days"] / span_days)
     top = raw.max()
     score_pct = ((raw / top) * 100).round(1) if top else pd.Series(0.0, index=b.index)
 
@@ -151,6 +96,7 @@ def bustout_table(stats, d, today):
         # numeric helpers for sorting, dropped before display
         "_days": b["Days"],
         "_overdue": days_ago,
+        "_plays": b["Times_Played"],
     })
 
 @st.cache_data(show_spinner=False)
@@ -269,58 +215,34 @@ def ranked(table):
 # STAT RENDERERS: each takes (t_df, t_stats) and draws its own controls + table
 # -------------------------
 
-def stat_most_played(t_df, t_stats):
-    years = sorted(t_df["Date"].dt.year.unique().tolist())
-    options = ["All Time"] + years
-    if st.session_state.get("stats_year_pick") not in options:
-        st.session_state["stats_year_pick"] = "All Time"
-    pick = st.select_slider("Year", options=options, key="stats_year_pick")
-
-    if pick == "All Time":
-        click_table(most_played_table(t_stats, t_df), key="tbl_mp", song_cols=("Title",),
-                    show_cols={"First Played": "First Location", "Last Played": "Last Location"},
-                    song_goto=SONG_PAGE, show_goto=SHOW_PAGE)
-        return
-
-    table = most_played_in_year(t_df, pick)
-    if table.empty:
-        dank_hex(f"No recordings in {pick}")
-        return
-    n = t_df.loc[t_df["Date"].dt.year == pick, "Date"].nunique()
-    dank_hex(f"**{pick}**", f"{n} recording{'' if n == 1 else 's'}")
-    click_table(ranked(table), key="tbl_year", song_cols=("Title",),
-                show_cols={"Last Played": "Last Location"},
-                song_goto=SONG_PAGE, show_goto=SHOW_PAGE)
-
-def stat_recent(t_df, t_stats):
-    sort = st.radio("Sort by:", ["Date", "Title"], horizontal=True, key="stats_recent_sort")
-    table = recently_played(t_stats, t_df)
-    if sort == "Title":
-        table = table.sort_values("Title", key=lambda s: s.str.lower()).reset_index(drop=True)
-    click_table(table, key="tbl_recent", song_cols=("Title",),
-                show_cols={"Last Played": "Last Location"}, song_goto=SONG_PAGE, show_goto=SHOW_PAGE)
-
-def stat_bustout(_t_df, _t_stats):
-    # Bustouts default to Dead Weight only, so this stat has its own checkbox.
-    dw = st.checkbox("Dead Weight Only", value=True, key="stats_bust_dw")
-    if dw:
-        b_df, b_stats = build_filtered(df, metadata, dead_weight_artists, (dead_weight_year, max_year))
-    else:
-        b_df, b_stats = build_filtered(df, metadata, [], (min_year, max_year))
-    if b_stats.empty:
+def stat_bustout(t_df, t_stats):
+    if t_stats.empty:
         dank_hex("No songs match")
         return
 
-    sort_cols = {"Score": "Overdue Score", "Days Since": "_days", "Next Expected": "_overdue"}
-    sort = st.radio("Sort by:", list(sort_cols), horizontal=True, key="stats_bust_sort")
+    # label -> (sort column, ascending)
+    sorts = {
+        "Most Played":   ("_plays",        False),
+        "Most Recent":   ("_days",         True),   # played most recently first
+        "Overdue Score":         ("Overdue Score", False),
+        "Next Expected": ("_overdue",      False),
+        "Days Since":    ("_days",         False),  # longest gap first
+    }
 
-    table = bustout_table(b_stats, b_df, today_naive)
-    table = (table.sort_values(sort_cols[sort], ascending=False, na_position="last")
-             .drop(columns=["_days", "_overdue"])
+    sort = st.radio("Sort by:", list(sorts), horizontal=True, key="stats_bust_sort")
+    col, asc = sorts[sort]
+
+    table = bustout_table(t_stats, t_df, today_naive)
+    # Overdue Score breaks ties, unless it's already the primary key
+    by = [col] if col == "Overdue Score" else [col, "Overdue Score"]
+    table = (table.sort_values(by, ascending=[asc] + [False] * (len(by) - 1), na_position="last")
+             .drop(columns=["_days", "_overdue", "_plays"])
              .reset_index(drop=True))
+    table["Overdue Score"] = table["Overdue Score"].map(_num)
+
     click_table(ranked(table), key="tbl_bust", song_cols=("Title",),
                 show_cols={"Last Played": "Last Location"}, song_goto=SONG_PAGE, show_goto=SHOW_PAGE)
-
+    
 def stat_gaps(t_df, t_stats):
     gap_df = longest_gaps(t_df)
     if gap_df.empty:
@@ -457,9 +379,7 @@ def stat_set_length(t_df, t_stats):
 
 GROUPS = ["Songs", "Setlists"]
 STATS = {
-    "most-played":     ("Songs", "Most Played", "Most Played Songs", stat_most_played, "global"),
-    "recently-played": ("Songs", "Recently Played", "Most Recently Played", stat_recent, "global"),
-    "bustout":         ("Songs", "Bustout Tracker", "Most Overdue Songs", stat_bustout, "own"),
+    "bustout":         ("Songs", "Dead Weight Song Tracker", "Dead Weight Song Tracker", stat_bustout, "global"),
     "longest-gaps":    ("Songs", "Longest Gaps", "Longest Historical Gap Between Plays", stat_gaps, "global"),
     "longest-jams":    ("Songs", "Longest Jams", "Longest Jams", stat_jams, "global"),
     "streaks":         ("Songs", "Streaks", "Active Setlist Streaks", stat_streaks, "global"),
@@ -524,7 +444,7 @@ sync_url(stat=pick, song=None, show=None, date=None)
 
 dw_on = False
 if dw_mode == "global":
-    dw_on = st.checkbox("Dead Weight Only", key="stats_dw")
+    dw_on = st.checkbox("Dead Weight Only", value=True, key="stats_dw")
 
 if dw_on:
     t_df, t_stats = build_filtered(df, metadata, dead_weight_artists, (dead_weight_year, max_year))
