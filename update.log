@@ -2562,3 +2562,52 @@
 2026-12-17 22:58:07  INFO       Data check: passed with 0 warning(s).
 2026-12-17 22:58:07  INFO       Git: pushed commit 52ac541
 2026-12-17 22:58:07  INFO       Took 24s.
+2026-12-21 23:25:36  INFO     ==================================================
+2026-12-21 23:25:36  INFO       DankApp Database Update
+2026-12-21 23:25:36  INFO     ==================================================
+2026-12-21 23:25:36  INFO     Working directory: C:\Users\Administrator\OneDrive\LoveDeep\danktuary-archive-clean
+2026-12-21 23:25:36  INFO     [1/9] Scan files...
+2026-12-21 23:25:45  INFO       scanner.py | Let's a-gooooo!
+2026-12-21 23:25:45  INFO       scanner.py | Loaded 6692 existing row(s); 5159 file(s) already catalogued and will be skipped.
+2026-12-21 23:25:45  INFO       scanner.py | Found extra column(s) in band_archive.csv added by another script: ['OneDrive Share URL']. Preserving them.
+2026-12-21 23:25:45  INFO       scanner.py | New folder detected: 'C:\Users\Administrator\OneDrive\LoveDeep\Audio Recordings\Jam Session Recordings 2021-\2026\2026-12-21 _ Jam Session'
+2026-12-21 23:25:45  INFO       scanner.py | New file detected: 'C:\Users\Administrator\OneDrive\LoveDeep\Audio Recordings\Jam Session Recordings 2021-\2026\2026-12-21 _ Jam Session\01_ St. Stephen _ The Music Never Stopped.mp3'
+2026-12-21 23:25:45  INFO       scanner.py | New file detected: 'C:\Users\Administrator\OneDrive\LoveDeep\Audio Recordings\Jam Session Recordings 2021-\2026\2026-12-21 _ Jam Session\02_ Estimated Prophet _ China Cat Sunflower _ I Know You Rider.mp3'
+2026-12-21 23:25:45  INFO       scanner.py | New file detected: 'C:\Users\Administrator\OneDrive\LoveDeep\Audio Recordings\Jam Session Recordings 2021-\2026\2026-12-21 _ Jam Session\03_ Atlantic City _ Wharf Rat.mp3'
+2026-12-21 23:25:45  INFO       scanner.py | New file detected: 'C:\Users\Administrator\OneDrive\LoveDeep\Audio Recordings\Jam Session Recordings 2021-\2026\2026-12-21 _ Jam Session\04_ It Makes No Difference.mp3'
+2026-12-21 23:25:45  INFO       scanner.py | New file detected: 'C:\Users\Administrator\OneDrive\LoveDeep\Audio Recordings\Jam Session Recordings 2021-\2026\2026-12-21 _ Jam Session\04_ Loser.mp3'
+2026-12-21 23:25:45  INFO       scanner.py | New file detected: 'C:\Users\Administrator\OneDrive\LoveDeep\Audio Recordings\Jam Session Recordings 2021-\2026\2026-12-21 _ Jam Session\05_ Midnight Moonlight.mp3'
+2026-12-21 23:25:45  INFO       scanner.py | New file detected: 'C:\Users\Administrator\OneDrive\LoveDeep\Audio Recordings\Jam Session Recordings 2021-\2026\2026-12-21 _ Jam Session\06_ Althea.mp3'
+2026-12-21 23:26:40  INFO       scanner.py | Added 11 new row(s) from 7 file(s); updated 0 placeholder(s) in place. CSV now has 6703 total row(s).
+2026-12-21 23:26:41  INFO     [2/9] Check the scan result...
+2026-12-21 23:26:41  INFO     Check passed (0 warning(s)).
+2026-12-21 23:26:41  INFO     [3/9] Upload to Internet Archive...
+2026-12-21 23:26:41  INFO     Skipping the Internet Archive upload (as requested).
+2026-12-21 23:26:41  INFO     [4/9] Analyze data...
+2026-12-21 23:26:42  INFO       analyze.py | song_stats.csv created!
+2026-12-21 23:26:42  INFO     [5/9] Build metadata...
+2026-12-21 23:26:43  INFO       build_metadata.py | Added 2 new song(s) to metadata: ['Estimated Prophet', 'St. Stephen']
+2026-12-21 23:26:43  INFO       build_metadata.py | song_metadata.csv updated!
+2026-12-21 23:26:43  INFO     [6/9] Fill missing artists...
+2026-12-21 23:26:43  INFO     2 song(s) have no artist on file.
+2026-12-21 23:26:51  INFO     Filled in 2 of 2 artist name(s).
+2026-12-21 23:26:51  INFO     [7/9] Generate share links...
+2026-12-21 23:26:57  INFO       generate_share_links.py | Found 1 folders to generate share links for.
+2026-12-21 23:26:57  INFO       generate_share_links.py |   Processing: LoveDeep/Audio Recordings/Jam Session Recordings 2021-/2026/2026-12-21 _ Jam Session
+2026-12-21 23:26:57  INFO       generate_share_links.py |     ✓ https://1drv.ms/f/c/436f797b4dd480a3/IgDOg1SLSp1ISLYgtaw3YntAAQkrInIXsyuNgLsKX9lXVoY
+2026-12-21 23:26:57  INFO       generate_share_links.py | 
+2026-12-21 23:26:57  INFO       generate_share_links.py | Done. 1 share links written to band_archive.csv.
+2026-12-21 23:26:57  INFO     [8/9] Final check before push...
+2026-12-21 23:26:57  INFO     Check passed (0 warning(s)).
+2026-12-21 23:26:57  INFO     [9/9] Commit and push...
+2026-12-21 23:26:58  INFO     Changes detected. Committing...
+2026-12-21 23:26:58  INFO     Pushing to GitHub...
+2026-12-21 23:27:02  INFO     Done! Streamlit Cloud will redeploy automatically in a minute or two.
+2026-12-21 23:27:02  INFO     Pipeline finished successfully.
+2026-12-21 23:27:02  INFO       Scan: 11 new track row(s) from 7 file(s)
+2026-12-21 23:27:02  INFO       Shows touched: 2026-12-21 — Danktuary Studios
+2026-12-21 23:27:02  INFO       Upload: skipped
+2026-12-21 23:27:02  INFO       Artist names filled in: 2
+2026-12-21 23:27:02  INFO       Data check: passed with 0 warning(s).
+2026-12-21 23:27:02  INFO       Git: pushed commit 8f03dc0
+2026-12-21 23:27:02  INFO       Took 1m 25s.

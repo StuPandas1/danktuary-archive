@@ -415,21 +415,21 @@ dank_header(subtitle="Heady Stats")
 # PICKER (state is settled before the widgets are created)
 # -------------------------
 
-incoming = url_from_browser("stat")                  # shared link, back/forward
+LEGACY = {"by-year": "bustout", "most-played": "bustout", "recently-played": "bustout"}
+raw = url_from_browser("stat")
+incoming = LEGACY.get(raw, raw)
 if incoming in STATS:
     st.session_state["stats_pick"] = incoming
     st.session_state["stats_group"] = STATS[incoming][0]
 
-if incoming == "by-year":          # merged into Most Played
-    incoming = "most-played"
-
-st.session_state.setdefault("stats_pick", "most-played")
-if st.session_state["stats_pick"] not in STATS:
-    st.session_state["stats_pick"] = "most-played"
+st.session_state.setdefault("stats_pick", "bustout")
+st.session_state.setdefault("stats_dw", True)          # Dead Weight on by default
+if st.session_state["stats_pick"] not in STATS:        # stale pick from an old session
+    st.session_state["stats_pick"] = "bustout"
 if st.session_state.get("stats_group") not in GROUPS:
     st.session_state["stats_group"] = STATS[st.session_state["stats_pick"]][0]
 group = st.session_state["stats_group"]
-if STATS[st.session_state["stats_pick"]][0] != group:        # switched groups: first stat of the new one
+if STATS[st.session_state["stats_pick"]][0] != group:  # switched groups: first stat of the new one
     st.session_state["stats_pick"] = next(k for k, v in STATS.items() if v[0] == group)
 
 st.segmented_control("Group", GROUPS, key="stats_group", label_visibility="collapsed")
