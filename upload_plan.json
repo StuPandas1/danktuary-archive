@@ -1,7 +1,120 @@
 [
   {
-    "identifier": "deadweight-2026-11-21-danktuary-studios",
-    "date": "2026-11-21",
+    "identifier": "deadweight-2026-10-17-danktuary-studios",
+    "date": "2026-10-17",
+    "location": "Danktuary Studios",
+    "files": [
+      {
+        "filename": "01_Catfish John_DITS.mp3",
+        "title": "Dancin In The Street"
+      },
+      {
+        "filename": "02_Whipping Post.mp3",
+        "title": "Whipping Post"
+      },
+      {
+        "filename": "03_It Must Have Been The Roses.mp3",
+        "title": "It Must Have Been The Roses"
+      },
+      {
+        "filename": "04_Midnight Moonlight.mp3",
+        "title": "Midnight Moonlight"
+      },
+      {
+        "filename": "05_Ship Of Fools_Truckin.mp3",
+        "title": "Truckin"
+      },
+      {
+        "filename": "06_Shakedown Street.mp3",
+        "title": "Shakedown Street"
+      },
+      {
+        "filename": "07_TMNS.mp3",
+        "title": "The Music Never Stopped"
+      }
+    ]
+  },
+  {
+    "identifier": "deadweight-2026-12-02-danktuary-studios",
+    "date": "2026-12-02",
+    "location": "Danktuary Studios",
+    "files": [
+      {
+        "filename": "01_ Cold Rain And Snow _ He's Gone.mp3",
+        "title": "He's Gone"
+      },
+      {
+        "filename": "02_ Stuck Inside of Mobile _ Bird Song.mp3",
+        "title": "Bird Song"
+      },
+      {
+        "filename": "03_ Loose Lucy.mp3",
+        "title": "Loose Lucy"
+      },
+      {
+        "filename": "04_ Brown Eyed Women.mp3",
+        "title": "Brown Eyed Women"
+      },
+      {
+        "filename": "05_ The Shape I'm In.mp3",
+        "title": "The Shape I'm In"
+      },
+      {
+        "filename": "06_ Truckin _ Stuck Inside Of Mobile _ Bird Song.mp3",
+        "title": "Bird Song (2)"
+      },
+      {
+        "filename": "07_ W.S. Walcott Medicine Show.mp3",
+        "title": "W.s. Walcott Medicine Show"
+      },
+      {
+        "filename": "08_ They Love Each Other _ Cumberland Blues.mp3",
+        "title": "Cumberland Blues"
+      },
+      {
+        "filename": "09_ Good Times.mp3",
+        "title": "Let The Good Times Roll"
+      }
+    ]
+  },
+  {
+    "identifier": "deadweight-2026-12-14-danktuary-studios",
+    "date": "2026-12-14",
+    "location": "Danktuary Studios",
+    "files": [
+      {
+        "filename": "01_ Brown Eyed Women.mp3",
+        "title": "Brown Eyed Women"
+      },
+      {
+        "filename": "02_ The Shape I'm In.mp3",
+        "title": "The Shape I'm In"
+      },
+      {
+        "filename": "03_ Truckin _ Stuck Inside of Mobile _ Bird Song.mp3",
+        "title": "Bird Song"
+      },
+      {
+        "filename": "04_ Truckin.mp3",
+        "title": "Truckin (2)"
+      },
+      {
+        "filename": "05_ Bird Song _ Truckin.mp3",
+        "title": "Truckin (3)"
+      },
+      {
+        "filename": "06_ Bird Song _ Truckin.mp3",
+        "title": "Truckin (4)"
+      },
+      {
+        "filename": "07_ Walcott _ Midnight Moonlight.mp3",
+        "title": "Midnight Moonlight"
+      }
+    ]
+  },
+  {
+    "identifier": "deadweight-2026-12-16-danktuary-studios",
+    "date": "2026-12-16",
     "location": "Danktuary Studios",
     "files": [
       {
@@ -17,16 +130,113 @@
         "title": "Bird Song"
       },
       {
-        "filename": "04_ Dire Wolf _ Cleveland.mp3",
-        "title": "Look Out Cleveland"
-      },
-      {
-        "filename": "05_ Scarlet Fire.mp3",
-        "title": "Fire On The Mountain"
-      },
-      {
-        "filename": "06_ Midnight Moonlight.mp3",
+        "filename": "04_ Walcott _ Midnight Moonlight.mp3",
         "title": "Midnight Moonlight"
+      },
+      {
+        "filename": "05_ Jack Straw.mp3",
+        "title": "Jack Straw"
+      },
+      {
+        "filename": "06_ Brown Eyed Women.mp3",
+        "title": "Brown Eyed Women (2)"
+      },
+      {
+        "filename": "07_ The Shape I'm In.mp3",
+        "title": "The Shape I'm In (2)"
+      },
+      {
+        "filename": "08_ Truckin _ Stuck Inside Of Mobile _ Bird Song.mp3",
+        "title": "Bird Song (2)"
+      },
+      {
+        "filename": "09_ Mission In The Rain.mp3",
+        "title": "Mission In The Rain"
+      }
+    ]
+  },
+  {
+    "identifier": "deadweight-2026-12-17-arlene-s-grocery",
+    "date": "2026-12-17",
+    "location": "Arlene's Grocery",
+    "files": [
+      {
+        "filename": "01_ Brown Eyed Women.mp3",
+        "title": "Brown Eyed Women"
+      },
+      {
+        "filename": "02_ The Shape I'm In.mp3",
+        "title": "The Shape I'm In"
+      },
+      {
+        "filename": "03_ Truckin _ Stuck Inside Of Mobile _ Bird Song.mp3",
+        "title": "Bird Song"
+      },
+      {
+        "filename": "04_ Walcott.mp3",
+        "title": "W.s. Walcott Medicine Show"
+      }
+    ]
+  },
+  {
+    "identifier": "deadweight-2026-12-21-danktuary-studios",
+    "date": "2026-12-21",
+    "location": "Danktuary Studios",
+    "files": [
+      {
+        "filename": "01_ St. Stephen _ The Music Never Stopped.mp3",
+        "title": "The Music Never Stopped"
+      },
+      {
+        "filename": "02_ Estimated Prophet _ China Cat Sunflower _ I Know You Rider.mp3",
+        "title": "I Know You Rider"
+      },
+      {
+        "filename": "03_ Atlantic City _ Wharf Rat.mp3",
+        "title": "Wharf Rat"
+      },
+      {
+        "filename": "04_ It Makes No Difference.mp3",
+        "title": "It Makes No Difference"
+      },
+      {
+        "filename": "04_ Loser.mp3",
+        "title": "Loser"
+      },
+      {
+        "filename": "05_ Midnight Moonlight.mp3",
+        "title": "Midnight Moonlight"
+      },
+      {
+        "filename": "06_ Althea.mp3",
+        "title": "Althea"
+      }
+    ]
+  },
+  {
+    "identifier": "deadweight-2026-12-28-danktuary-studios",
+    "date": "2026-12-28",
+    "location": "Danktuary Studios",
+    "files": [
+      {
+        "filename": "01_ Viola Lee Blues _ China Rider.mp3",
+        "title": "I Know You Rider"
+      },
+      {
+        "filename": "02_ Estimated Prophet _ Not Fade Away _ Back On The Train.mp3",
+        "title": "Back On The Train"
+      },
+      {
+        "filename": "03_ Uncle John's Band.mp3",
+        "title": "Uncle John's Band"
+      },
+      {
+        "filename": "04_ Help On The Way _ Slipknot _ Franklin's Tower.mp3",
+        "title": "Franklin's Tower"
+      },
+      {
+        "filename": "05_ It Makes No Difference.mp3",
+        "title": "It Makes No Difference"
       }
     ]
   }

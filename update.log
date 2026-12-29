@@ -2611,3 +2611,494 @@
 2026-12-21 23:27:02  INFO       Data check: passed with 0 warning(s).
 2026-12-21 23:27:02  INFO       Git: pushed commit 8f03dc0
 2026-12-21 23:27:02  INFO       Took 1m 25s.
+2026-12-29 09:28:24  INFO     ==================================================
+2026-12-29 09:28:24  INFO       DankApp Database Update
+2026-12-29 09:28:24  INFO     ==================================================
+2026-12-29 09:28:24  INFO     Working directory: C:\Users\Administrator\OneDrive\LoveDeep\danktuary-archive-clean
+2026-12-29 09:28:24  INFO     [1/9] Scan files...
+2026-12-29 09:28:33  INFO       scanner.py | Let's a-gooooo!
+2026-12-29 09:28:33  INFO       scanner.py | Loaded 6703 existing row(s); 5166 file(s) already catalogued and will be skipped.
+2026-12-29 09:28:33  INFO       scanner.py | Found extra column(s) in band_archive.csv added by another script: ['OneDrive Share URL']. Preserving them.
+2026-12-29 09:28:33  INFO       scanner.py | New folder detected: 'C:\Users\Administrator\OneDrive\LoveDeep\Audio Recordings\Jam Session Recordings 2021-\2026\2026-12-28 _ Jam Session'
+2026-12-29 09:28:33  INFO       scanner.py | New file detected: 'C:\Users\Administrator\OneDrive\LoveDeep\Audio Recordings\Jam Session Recordings 2021-\2026\2026-12-28 _ Jam Session\01_ Viola Lee Blues _ China Rider.mp3'
+2026-12-29 09:28:33  INFO       scanner.py | New file detected: 'C:\Users\Administrator\OneDrive\LoveDeep\Audio Recordings\Jam Session Recordings 2021-\2026\2026-12-28 _ Jam Session\02_ Estimated Prophet _ Not Fade Away _ Back On The Train.mp3'
+2026-12-29 09:28:33  INFO       scanner.py | New file detected: 'C:\Users\Administrator\OneDrive\LoveDeep\Audio Recordings\Jam Session Recordings 2021-\2026\2026-12-28 _ Jam Session\03_ Uncle John's Band.mp3'
+2026-12-29 09:28:33  INFO       scanner.py | New file detected: 'C:\Users\Administrator\OneDrive\LoveDeep\Audio Recordings\Jam Session Recordings 2021-\2026\2026-12-28 _ Jam Session\04_ Help On The Way _ Slipknot _ Franklin's Tower.mp3'
+2026-12-29 09:28:33  INFO       scanner.py | New file detected: 'C:\Users\Administrator\OneDrive\LoveDeep\Audio Recordings\Jam Session Recordings 2021-\2026\2026-12-28 _ Jam Session\05_ It Makes No Difference.mp3'
+2026-12-29 09:28:37  INFO       scanner.py | Added 11 new row(s) from 5 file(s); updated 0 placeholder(s) in place. CSV now has 6714 total row(s).
+2026-12-29 09:28:38  INFO     [2/9] Check the scan result...
+2026-12-29 09:28:38  INFO     Check passed (0 warning(s)).
+2026-12-29 09:28:38  INFO     [3/9] Upload to Internet Archive...
+2026-12-29 09:28:38  INFO     Checking what needs uploading to the Internet Archive...
+2026-12-29 09:28:59  INFO       upload_to_archive.py | Wrote upload plan: 7 show(s), 48 file(s) to upload.
+2026-12-29 09:28:59  INFO     48 file(s) across 7 show(s) are ready to upload.
+2026-12-29 09:29:03  INFO     Uploading...
+2026-12-29 09:29:27  INFO       upload_to_archive.py | 2026-10-17 — Danktuary Studios
+2026-12-29 09:29:27  INFO       upload_to_archive.py |   deadweight-2026-10-17-danktuary-studios: 0 file(s) already confirmed, uploading 7 file(s)...
+2026-12-29 09:29:27  INFO       upload_to_archive.py | 
+2026-12-29 09:29:28  INFO       upload_to_archive.py |  uploading 01_Catfish John_DITS.mp3:   0%|          | 0/17 [00:00<?, ?MiB/s]
+2026-12-29 09:29:28  INFO       upload_to_archive.py |  uploading 01_Catfish John_DITS.mp3:   6%|▌         | 1/17 [00:00<00:12,  1.24MiB/s]
+2026-12-29 09:29:28  INFO       upload_to_archive.py |  uploading 01_Catfish John_DITS.mp3:  18%|█▊        | 3/17 [00:00<00:03,  4.01MiB/s]
+2026-12-29 09:29:28  INFO       upload_to_archive.py |  uploading 01_Catfish John_DITS.mp3:  29%|██▉       | 5/17 [00:01<00:02,  4.83MiB/s]
+2026-12-29 09:29:28  INFO       upload_to_archive.py |  uploading 01_Catfish John_DITS.mp3:  35%|███▌      | 6/17 [00:01<00:02,  4.64MiB/s]
+2026-12-29 09:29:29  INFO       upload_to_archive.py |  uploading 01_Catfish John_DITS.mp3:  41%|████      | 7/17 [00:01<00:02,  4.51MiB/s]
+2026-12-29 09:29:30  INFO       upload_to_archive.py |  uploading 01_Catfish John_DITS.mp3:  47%|████▋     | 8/17 [00:02<00:02,  3.16MiB/s]
+2026-12-29 09:29:30  INFO       upload_to_archive.py |  uploading 01_Catfish John_DITS.mp3:  53%|█████▎    | 9/17 [00:02<00:03,  2.50MiB/s]
+2026-12-29 09:29:31  INFO       upload_to_archive.py |  uploading 01_Catfish John_DITS.mp3:  59%|█████▉    | 10/17 [00:03<00:03,  2.24MiB/s]
+2026-12-29 09:29:32  INFO       upload_to_archive.py |  uploading 01_Catfish John_DITS.mp3:  65%|██████▍   | 11/17 [00:04<00:03,  1.96MiB/s]
+2026-12-29 09:29:33  INFO       upload_to_archive.py |  uploading 01_Catfish John_DITS.mp3:  71%|███████   | 12/17 [00:04<00:02,  1.71MiB/s]
+2026-12-29 09:29:34  INFO       upload_to_archive.py |  uploading 01_Catfish John_DITS.mp3:  76%|███████▋  | 13/17 [00:06<00:03,  1.29MiB/s]
+2026-12-29 09:29:36  INFO       upload_to_archive.py |  uploading 01_Catfish John_DITS.mp3:  82%|████████▏ | 14/17 [00:07<00:03,  1.02s/MiB]
+2026-12-29 09:29:37  INFO       upload_to_archive.py |  uploading 01_Catfish John_DITS.mp3:  88%|████████▊ | 15/17 [00:09<00:02,  1.13s/MiB]
+2026-12-29 09:29:37  INFO       upload_to_archive.py |  uploading 01_Catfish John_DITS.mp3:  94%|█████████▍| 16/17 [00:10<00:01,  1.09s/MiB]
+2026-12-29 09:29:37  INFO       upload_to_archive.py |  uploading 01_Catfish John_DITS.mp3: 100%|██████████| 17/17 [00:10<00:00,  1.12MiB/s]
+2026-12-29 09:29:37  INFO       upload_to_archive.py |  uploading 01_Catfish John_DITS.mp3: 100%|██████████| 17/17 [00:10<00:00,  1.62MiB/s]
+2026-12-29 09:30:07  INFO       upload_to_archive.py | 
+2026-12-29 09:30:08  INFO       upload_to_archive.py |  uploading 02_Whipping Post.mp3:   0%|          | 0/8 [00:00<?, ?MiB/s]
+2026-12-29 09:30:08  INFO       upload_to_archive.py |  uploading 02_Whipping Post.mp3:  12%|█▎        | 1/8 [00:00<00:05,  1.21MiB/s]
+2026-12-29 09:30:08  INFO       upload_to_archive.py |  uploading 02_Whipping Post.mp3:  38%|███▊      | 3/8 [00:01<00:01,  3.58MiB/s]
+2026-12-29 09:30:09  INFO       upload_to_archive.py |  uploading 02_Whipping Post.mp3:  50%|█████     | 4/8 [00:01<00:01,  3.63MiB/s]
+2026-12-29 09:30:09  INFO       upload_to_archive.py |  uploading 02_Whipping Post.mp3:  75%|███████▌  | 6/8 [00:01<00:00,  4.59MiB/s]
+2026-12-29 09:30:09  INFO       upload_to_archive.py |  uploading 02_Whipping Post.mp3:  88%|████████▊ | 7/8 [00:02<00:00,  3.66MiB/s]
+2026-12-29 09:30:09  INFO       upload_to_archive.py |  uploading 02_Whipping Post.mp3: 100%|██████████| 8/8 [00:02<00:00,  3.56MiB/s]
+2026-12-29 09:30:09  INFO       upload_to_archive.py |  uploading 02_Whipping Post.mp3: 100%|██████████| 8/8 [00:02<00:00,  3.45MiB/s]
+2026-12-29 09:30:15  INFO       upload_to_archive.py | 
+2026-12-29 09:30:16  INFO       upload_to_archive.py |  uploading 03_It Must Have Been The Roses.mp3:   0%|          | 0/7 [00:00<?, ?MiB/s]
+2026-12-29 09:30:16  INFO       upload_to_archive.py |  uploading 03_It Must Have Been The Roses.mp3:  14%|█▍        | 1/7 [00:00<00:04,  1.34MiB/s]
+2026-12-29 09:30:16  INFO       upload_to_archive.py |  uploading 03_It Must Have Been The Roses.mp3:  57%|█████▋    | 4/7 [00:00<00:00,  5.69MiB/s]
+2026-12-29 09:30:16  INFO       upload_to_archive.py |  uploading 03_It Must Have Been The Roses.mp3:  86%|████████▌ | 6/7 [00:00<00:00,  8.10MiB/s]
+2026-12-29 09:30:16  INFO       upload_to_archive.py |  uploading 03_It Must Have Been The Roses.mp3: 100%|██████████| 7/7 [00:00<00:00,  7.10MiB/s]
+2026-12-29 09:30:23  INFO       upload_to_archive.py | 
+2026-12-29 09:30:24  INFO       upload_to_archive.py |  uploading 04_Midnight Moonlight.mp3:   0%|          | 0/6 [00:00<?, ?MiB/s]
+2026-12-29 09:30:24  INFO       upload_to_archive.py |  uploading 04_Midnight Moonlight.mp3:  17%|█▋        | 1/6 [00:00<00:04,  1.20MiB/s]
+2026-12-29 09:30:24  INFO       upload_to_archive.py |  uploading 04_Midnight Moonlight.mp3:  33%|███▎      | 2/6 [00:01<00:02,  1.96MiB/s]
+2026-12-29 09:30:25  INFO       upload_to_archive.py |  uploading 04_Midnight Moonlight.mp3:  50%|█████     | 3/6 [00:01<00:01,  2.47MiB/s]
+2026-12-29 09:30:25  INFO       upload_to_archive.py |  uploading 04_Midnight Moonlight.mp3:  67%|██████▋   | 4/6 [00:01<00:00,  2.80MiB/s]
+2026-12-29 09:30:25  INFO       upload_to_archive.py |  uploading 04_Midnight Moonlight.mp3:  83%|████████▎ | 5/6 [00:01<00:00,  3.13MiB/s]
+2026-12-29 09:30:25  INFO       upload_to_archive.py |  uploading 04_Midnight Moonlight.mp3: 100%|██████████| 6/6 [00:02<00:00,  2.99MiB/s]
+2026-12-29 09:30:34  INFO       upload_to_archive.py | 
+2026-12-29 09:30:35  INFO       upload_to_archive.py |  uploading 05_Ship Of Fools_Truckin.mp3:   0%|          | 0/16 [00:00<?, ?MiB/s]
+2026-12-29 09:30:35  INFO       upload_to_archive.py |  uploading 05_Ship Of Fools_Truckin.mp3:   6%|▋         | 1/16 [00:00<00:12,  1.23MiB/s]
+2026-12-29 09:30:35  INFO       upload_to_archive.py |  uploading 05_Ship Of Fools_Truckin.mp3:  19%|█▉        | 3/16 [00:00<00:03,  3.71MiB/s]
+2026-12-29 09:30:35  INFO       upload_to_archive.py |  uploading 05_Ship Of Fools_Truckin.mp3:  25%|██▌       | 4/16 [00:01<00:02,  4.04MiB/s]
+2026-12-29 09:30:35  INFO       upload_to_archive.py |  uploading 05_Ship Of Fools_Truckin.mp3:  31%|███▏      | 5/16 [00:01<00:02,  4.64MiB/s]
+2026-12-29 09:30:36  INFO       upload_to_archive.py |  uploading 05_Ship Of Fools_Truckin.mp3:  38%|███▊      | 6/16 [00:01<00:02,  4.99MiB/s]
+2026-12-29 09:30:36  INFO       upload_to_archive.py |  uploading 05_Ship Of Fools_Truckin.mp3:  44%|████▍     | 7/16 [00:01<00:01,  5.36MiB/s]
+2026-12-29 09:30:36  INFO       upload_to_archive.py |  uploading 05_Ship Of Fools_Truckin.mp3:  50%|█████     | 8/16 [00:01<00:01,  5.45MiB/s]
+2026-12-29 09:30:36  INFO       upload_to_archive.py |  uploading 05_Ship Of Fools_Truckin.mp3:  56%|█████▋    | 9/16 [00:01<00:01,  5.87MiB/s]
+2026-12-29 09:30:36  INFO       upload_to_archive.py |  uploading 05_Ship Of Fools_Truckin.mp3:  62%|██████▎   | 10/16 [00:02<00:01,  5.83MiB/s]
+2026-12-29 09:30:36  INFO       upload_to_archive.py |  uploading 05_Ship Of Fools_Truckin.mp3:  69%|██████▉   | 11/16 [00:02<00:00,  5.98MiB/s]
+2026-12-29 09:30:37  INFO       upload_to_archive.py |  uploading 05_Ship Of Fools_Truckin.mp3:  75%|███████▌  | 12/16 [00:02<00:00,  5.91MiB/s]
+2026-12-29 09:30:37  INFO       upload_to_archive.py |  uploading 05_Ship Of Fools_Truckin.mp3:  81%|████████▏ | 13/16 [00:02<00:00,  4.29MiB/s]
+2026-12-29 09:30:38  INFO       upload_to_archive.py |  uploading 05_Ship Of Fools_Truckin.mp3:  88%|████████▊ | 14/16 [00:03<00:00,  3.17MiB/s]
+2026-12-29 09:30:38  INFO       upload_to_archive.py |  uploading 05_Ship Of Fools_Truckin.mp3:  94%|█████████▍| 15/16 [00:03<00:00,  2.72MiB/s]
+2026-12-29 09:30:38  INFO       upload_to_archive.py |  uploading 05_Ship Of Fools_Truckin.mp3: 100%|██████████| 16/16 [00:03<00:00,  4.15MiB/s]
+2026-12-29 09:30:40  INFO       upload_to_archive.py | 
+2026-12-29 09:30:43  INFO       upload_to_archive.py |  uploading 06_Shakedown Street.mp3:   0%|          | 0/14 [00:00<?, ?MiB/s]
+2026-12-29 09:30:44  INFO       upload_to_archive.py |  uploading 06_Shakedown Street.mp3:   7%|▋         | 1/14 [00:02<00:37,  2.91s/MiB]
+2026-12-29 09:30:45  INFO       upload_to_archive.py |  uploading 06_Shakedown Street.mp3:  14%|█▍        | 2/14 [00:04<00:22,  1.92s/MiB]
+2026-12-29 09:30:46  INFO       upload_to_archive.py |  uploading 06_Shakedown Street.mp3:  21%|██▏       | 3/14 [00:05<00:16,  1.47s/MiB]
+2026-12-29 09:30:47  INFO       upload_to_archive.py |  uploading 06_Shakedown Street.mp3:  29%|██▊       | 4/14 [00:05<00:12,  1.24s/MiB]
+2026-12-29 09:30:47  INFO       upload_to_archive.py |  uploading 06_Shakedown Street.mp3:  36%|███▌      | 5/14 [00:06<00:10,  1.11s/MiB]
+2026-12-29 09:30:48  INFO       upload_to_archive.py |  uploading 06_Shakedown Street.mp3:  43%|████▎     | 6/14 [00:07<00:07,  1.01MiB/s]
+2026-12-29 09:30:49  INFO       upload_to_archive.py |  uploading 06_Shakedown Street.mp3:  50%|█████     | 7/14 [00:08<00:06,  1.10MiB/s]
+2026-12-29 09:30:49  INFO       upload_to_archive.py |  uploading 06_Shakedown Street.mp3:  57%|█████▋    | 8/14 [00:09<00:05,  1.20MiB/s]
+2026-12-29 09:30:50  INFO       upload_to_archive.py |  uploading 06_Shakedown Street.mp3:  64%|██████▍   | 9/14 [00:09<00:03,  1.31MiB/s]
+2026-12-29 09:30:51  INFO       upload_to_archive.py |  uploading 06_Shakedown Street.mp3:  71%|███████▏  | 10/14 [00:10<00:02,  1.41MiB/s]
+2026-12-29 09:30:51  INFO       upload_to_archive.py |  uploading 06_Shakedown Street.mp3:  79%|███████▊  | 11/14 [00:10<00:01,  1.50MiB/s]
+2026-12-29 09:30:52  INFO       upload_to_archive.py |  uploading 06_Shakedown Street.mp3:  86%|████████▌ | 12/14 [00:11<00:01,  1.59MiB/s]
+2026-12-29 09:30:52  INFO       upload_to_archive.py |  uploading 06_Shakedown Street.mp3:  93%|█████████▎| 13/14 [00:11<00:00,  1.65MiB/s]
+2026-12-29 09:30:52  INFO       upload_to_archive.py |  uploading 06_Shakedown Street.mp3: 100%|██████████| 14/14 [00:11<00:00,  1.18MiB/s]
+2026-12-29 09:30:56  INFO       upload_to_archive.py | 
+2026-12-29 09:30:57  INFO       upload_to_archive.py |  uploading 07_TMNS.mp3:   0%|          | 0/8 [00:00<?, ?MiB/s]
+2026-12-29 09:30:58  INFO       upload_to_archive.py |  uploading 07_TMNS.mp3:  12%|█▎        | 1/8 [00:00<00:06,  1.13MiB/s]
+2026-12-29 09:30:58  INFO       upload_to_archive.py |  uploading 07_TMNS.mp3:  25%|██▌       | 2/8 [00:01<00:03,  1.59MiB/s]
+2026-12-29 09:30:59  INFO       upload_to_archive.py |  uploading 07_TMNS.mp3:  38%|███▊      | 3/8 [00:02<00:03,  1.48MiB/s]
+2026-12-29 09:31:00  INFO       upload_to_archive.py |  uploading 07_TMNS.mp3:  50%|█████     | 4/8 [00:02<00:02,  1.42MiB/s]
+2026-12-29 09:31:00  INFO       upload_to_archive.py |  uploading 07_TMNS.mp3:  62%|██████▎   | 5/8 [00:03<00:02,  1.40MiB/s]
+2026-12-29 09:31:01  INFO       upload_to_archive.py |  uploading 07_TMNS.mp3:  75%|███████▌  | 6/8 [00:04<00:01,  1.43MiB/s]
+2026-12-29 09:31:02  INFO       upload_to_archive.py |  uploading 07_TMNS.mp3:  88%|████████▊ | 7/8 [00:04<00:00,  1.49MiB/s]
+2026-12-29 09:31:02  INFO       upload_to_archive.py |  uploading 07_TMNS.mp3: 100%|██████████| 8/8 [00:05<00:00,  1.60MiB/s]
+2026-12-29 09:31:02  INFO       upload_to_archive.py |  uploading 07_TMNS.mp3: 100%|██████████| 8/8 [00:05<00:00,  1.49MiB/s]
+2026-12-29 09:32:06  INFO       upload_to_archive.py | 2026-12-02 — Danktuary Studios
+2026-12-29 09:32:06  INFO       upload_to_archive.py |   deadweight-2026-12-02-danktuary-studios: 0 file(s) already confirmed, uploading 9 file(s)...
+2026-12-29 09:32:06  INFO       upload_to_archive.py | 
+2026-12-29 09:32:07  INFO       upload_to_archive.py |  uploading 01_ Cold Rain And Snow _ He's Gone.mp3:   0%|          | 0/7 [00:00<?, ?MiB/s]
+2026-12-29 09:32:07  INFO       upload_to_archive.py |  uploading 01_ Cold Rain And Snow _ He's Gone.mp3:  14%|█▍        | 1/7 [00:00<00:04,  1.40MiB/s]
+2026-12-29 09:32:07  INFO       upload_to_archive.py |  uploading 01_ Cold Rain And Snow _ He's Gone.mp3:  43%|████▎     | 3/7 [00:00<00:01,  3.99MiB/s]
+2026-12-29 09:32:08  INFO       upload_to_archive.py |  uploading 01_ Cold Rain And Snow _ He's Gone.mp3:  71%|███████▏  | 5/7 [00:01<00:00,  5.01MiB/s]
+2026-12-29 09:32:08  INFO       upload_to_archive.py |  uploading 01_ Cold Rain And Snow _ He's Gone.mp3:  86%|████████▌ | 6/7 [00:01<00:00,  4.65MiB/s]
+2026-12-29 09:32:08  INFO       upload_to_archive.py |  uploading 01_ Cold Rain And Snow _ He's Gone.mp3: 100%|██████████| 7/7 [00:01<00:00,  4.43MiB/s]
+2026-12-29 09:32:08  INFO       upload_to_archive.py |  uploading 01_ Cold Rain And Snow _ He's Gone.mp3: 100%|██████████| 7/7 [00:01<00:00,  4.10MiB/s]
+2026-12-29 09:32:36  INFO       upload_to_archive.py | 
+2026-12-29 09:32:37  INFO       upload_to_archive.py |  uploading 02_ Stuck Inside of Mobile _ Bird Song.mp3:   0%|          | 0/28 [00:00<?, ?MiB/s]
+2026-12-29 09:32:37  INFO       upload_to_archive.py |  uploading 02_ Stuck Inside of Mobile _ Bird Song.mp3:   4%|▎         | 1/28 [00:00<00:20,  1.30MiB/s]
+2026-12-29 09:32:38  INFO       upload_to_archive.py |  uploading 02_ Stuck Inside of Mobile _ Bird Song.mp3:  11%|█         | 3/28 [00:00<00:06,  4.04MiB/s]
+2026-12-29 09:32:38  INFO       upload_to_archive.py |  uploading 02_ Stuck Inside of Mobile _ Bird Song.mp3:  14%|█▍        | 4/28 [00:01<00:05,  4.44MiB/s]
+2026-12-29 09:32:38  INFO       upload_to_archive.py |  uploading 02_ Stuck Inside of Mobile _ Bird Song.mp3:  18%|█▊        | 5/28 [00:01<00:05,  4.40MiB/s]
+2026-12-29 09:32:39  INFO       upload_to_archive.py |  uploading 02_ Stuck Inside of Mobile _ Bird Song.mp3:  21%|██▏       | 6/28 [00:01<00:05,  3.99MiB/s]
+2026-12-29 09:32:39  INFO       upload_to_archive.py |  uploading 02_ Stuck Inside of Mobile _ Bird Song.mp3:  25%|██▌       | 7/28 [00:02<00:07,  2.78MiB/s]
+2026-12-29 09:32:40  INFO       upload_to_archive.py |  uploading 02_ Stuck Inside of Mobile _ Bird Song.mp3:  29%|██▊       | 8/28 [00:02<00:09,  2.10MiB/s]
+2026-12-29 09:32:41  INFO       upload_to_archive.py |  uploading 02_ Stuck Inside of Mobile _ Bird Song.mp3:  32%|███▏      | 9/28 [00:03<00:10,  1.85MiB/s]
+2026-12-29 09:32:41  INFO       upload_to_archive.py |  uploading 02_ Stuck Inside of Mobile _ Bird Song.mp3:  36%|███▌      | 10/28 [00:04<00:09,  1.87MiB/s]
+2026-12-29 09:32:42  INFO       upload_to_archive.py |  uploading 02_ Stuck Inside of Mobile _ Bird Song.mp3:  39%|███▉      | 11/28 [00:04<00:09,  1.85MiB/s]
+2026-12-29 09:32:43  INFO       upload_to_archive.py |  uploading 02_ Stuck Inside of Mobile _ Bird Song.mp3:  43%|████▎     | 12/28 [00:05<00:09,  1.73MiB/s]
+2026-12-29 09:32:43  INFO       upload_to_archive.py |  uploading 02_ Stuck Inside of Mobile _ Bird Song.mp3:  46%|████▋     | 13/28 [00:06<00:09,  1.60MiB/s]
+2026-12-29 09:32:44  INFO       upload_to_archive.py |  uploading 02_ Stuck Inside of Mobile _ Bird Song.mp3:  50%|█████     | 14/28 [00:06<00:08,  1.56MiB/s]
+2026-12-29 09:32:44  INFO       upload_to_archive.py |  uploading 02_ Stuck Inside of Mobile _ Bird Song.mp3:  54%|█████▎    | 15/28 [00:07<00:08,  1.56MiB/s]
+2026-12-29 09:32:45  INFO       upload_to_archive.py |  uploading 02_ Stuck Inside of Mobile _ Bird Song.mp3:  57%|█████▋    | 16/28 [00:08<00:07,  1.60MiB/s]
+2026-12-29 09:32:46  INFO       upload_to_archive.py |  uploading 02_ Stuck Inside of Mobile _ Bird Song.mp3:  61%|██████    | 17/28 [00:08<00:06,  1.66MiB/s]
+2026-12-29 09:32:46  INFO       upload_to_archive.py |  uploading 02_ Stuck Inside of Mobile _ Bird Song.mp3:  64%|██████▍   | 18/28 [00:09<00:05,  1.68MiB/s]
+2026-12-29 09:32:47  INFO       upload_to_archive.py |  uploading 02_ Stuck Inside of Mobile _ Bird Song.mp3:  68%|██████▊   | 19/28 [00:09<00:05,  1.79MiB/s]
+2026-12-29 09:32:47  INFO       upload_to_archive.py |  uploading 02_ Stuck Inside of Mobile _ Bird Song.mp3:  71%|███████▏  | 20/28 [00:10<00:04,  1.87MiB/s]
+2026-12-29 09:32:47  INFO       upload_to_archive.py |  uploading 02_ Stuck Inside of Mobile _ Bird Song.mp3:  75%|███████▌  | 21/28 [00:10<00:03,  1.95MiB/s]
+2026-12-29 09:32:48  INFO       upload_to_archive.py |  uploading 02_ Stuck Inside of Mobile _ Bird Song.mp3:  79%|███████▊  | 22/28 [00:10<00:02,  2.05MiB/s]
+2026-12-29 09:32:48  INFO       upload_to_archive.py |  uploading 02_ Stuck Inside of Mobile _ Bird Song.mp3:  82%|████████▏ | 23/28 [00:11<00:02,  2.01MiB/s]
+2026-12-29 09:32:49  INFO       upload_to_archive.py |  uploading 02_ Stuck Inside of Mobile _ Bird Song.mp3:  86%|████████▌ | 24/28 [00:12<00:02,  1.99MiB/s]
+2026-12-29 09:32:50  INFO       upload_to_archive.py |  uploading 02_ Stuck Inside of Mobile _ Bird Song.mp3:  89%|████████▉ | 25/28 [00:12<00:01,  1.79MiB/s]
+2026-12-29 09:32:50  INFO       upload_to_archive.py |  uploading 02_ Stuck Inside of Mobile _ Bird Song.mp3:  93%|█████████▎| 26/28 [00:13<00:01,  1.69MiB/s]
+2026-12-29 09:32:50  INFO       upload_to_archive.py |  uploading 02_ Stuck Inside of Mobile _ Bird Song.mp3:  96%|█████████▋| 27/28 [00:13<00:00,  1.68MiB/s]
+2026-12-29 09:32:50  INFO       upload_to_archive.py |  uploading 02_ Stuck Inside of Mobile _ Bird Song.mp3: 100%|██████████| 28/28 [00:13<00:00,  2.00MiB/s]
+2026-12-29 09:32:53  INFO       upload_to_archive.py | 
+2026-12-29 09:32:54  INFO       upload_to_archive.py |  uploading 03_ Loose Lucy.mp3:   0%|          | 0/4 [00:00<?, ?MiB/s]
+2026-12-29 09:32:54  INFO       upload_to_archive.py |  uploading 03_ Loose Lucy.mp3:  25%|██▌       | 1/4 [00:00<00:02,  1.47MiB/s]
+2026-12-29 09:32:54  INFO       upload_to_archive.py |  uploading 03_ Loose Lucy.mp3:  50%|█████     | 2/4 [00:00<00:00,  2.16MiB/s]
+2026-12-29 09:32:54  INFO       upload_to_archive.py |  uploading 03_ Loose Lucy.mp3:  75%|███████▌  | 3/4 [00:01<00:00,  2.63MiB/s]
+2026-12-29 09:32:54  INFO       upload_to_archive.py |  uploading 03_ Loose Lucy.mp3: 100%|██████████| 4/4 [00:01<00:00,  2.96MiB/s]
+2026-12-29 09:33:00  INFO       upload_to_archive.py | 
+2026-12-29 09:33:01  INFO       upload_to_archive.py |  uploading 04_ Brown Eyed Women.mp3:   0%|          | 0/8 [00:00<?, ?MiB/s]
+2026-12-29 09:33:01  INFO       upload_to_archive.py |  uploading 04_ Brown Eyed Women.mp3:  12%|█▎        | 1/8 [00:00<00:05,  1.39MiB/s]
+2026-12-29 09:33:02  INFO       upload_to_archive.py |  uploading 04_ Brown Eyed Women.mp3:  25%|██▌       | 2/8 [00:00<00:02,  2.51MiB/s]
+2026-12-29 09:33:02  INFO       upload_to_archive.py |  uploading 04_ Brown Eyed Women.mp3:  50%|█████     | 4/8 [00:01<00:00,  4.69MiB/s]
+2026-12-29 09:33:02  INFO       upload_to_archive.py |  uploading 04_ Brown Eyed Women.mp3:  62%|██████▎   | 5/8 [00:01<00:00,  4.68MiB/s]
+2026-12-29 09:33:03  INFO       upload_to_archive.py |  uploading 04_ Brown Eyed Women.mp3:  75%|███████▌  | 6/8 [00:01<00:00,  3.46MiB/s]
+2026-12-29 09:33:03  INFO       upload_to_archive.py |  uploading 04_ Brown Eyed Women.mp3:  88%|████████▊ | 7/8 [00:02<00:00,  2.75MiB/s]
+2026-12-29 09:33:03  INFO       upload_to_archive.py |  uploading 04_ Brown Eyed Women.mp3: 100%|██████████| 8/8 [00:02<00:00,  2.20MiB/s]
+2026-12-29 09:33:03  INFO       upload_to_archive.py |  uploading 04_ Brown Eyed Women.mp3: 100%|██████████| 8/8 [00:02<00:00,  2.69MiB/s]
+2026-12-29 09:33:06  INFO       upload_to_archive.py | 
+2026-12-29 09:33:07  INFO       upload_to_archive.py |  uploading 05_ The Shape I'm In.mp3:   0%|          | 0/7 [00:00<?, ?MiB/s]
+2026-12-29 09:33:07  INFO       upload_to_archive.py |  uploading 05_ The Shape I'm In.mp3:  14%|█▍        | 1/7 [00:00<00:04,  1.32MiB/s]
+2026-12-29 09:33:07  INFO       upload_to_archive.py |  uploading 05_ The Shape I'm In.mp3:  57%|█████▋    | 4/7 [00:00<00:00,  5.11MiB/s]
+2026-12-29 09:33:07  INFO       upload_to_archive.py |  uploading 05_ The Shape I'm In.mp3:  71%|███████▏  | 5/7 [00:01<00:00,  5.83MiB/s]
+2026-12-29 09:33:07  INFO       upload_to_archive.py |  uploading 05_ The Shape I'm In.mp3:  86%|████████▌ | 6/7 [00:01<00:00,  5.52MiB/s]
+2026-12-29 09:33:07  INFO       upload_to_archive.py |  uploading 05_ The Shape I'm In.mp3: 100%|██████████| 7/7 [00:01<00:00,  5.53MiB/s]
+2026-12-29 09:33:10  INFO       upload_to_archive.py | 
+2026-12-29 09:33:11  INFO       upload_to_archive.py |  uploading 06_ Truckin _ Stuck Inside Of Mobile _ Bird Song.mp3:   0%|          | 0/42 [00:00<?, ?MiB/s]
+2026-12-29 09:33:11  INFO       upload_to_archive.py |  uploading 06_ Truckin _ Stuck Inside Of Mobile _ Bird Song.mp3:   2%|▏         | 1/42 [00:00<00:29,  1.40MiB/s]
+2026-12-29 09:33:12  INFO       upload_to_archive.py |  uploading 06_ Truckin _ Stuck Inside Of Mobile _ Bird Song.mp3:   5%|▍         | 2/42 [00:00<00:16,  2.49MiB/s]
+2026-12-29 09:33:12  INFO       upload_to_archive.py |  uploading 06_ Truckin _ Stuck Inside Of Mobile _ Bird Song.mp3:   7%|▋         | 3/42 [00:01<00:13,  2.95MiB/s]
+2026-12-29 09:33:12  INFO       upload_to_archive.py |  uploading 06_ Truckin _ Stuck Inside Of Mobile _ Bird Song.mp3:  10%|▉         | 4/42 [00:01<00:10,  3.65MiB/s]
+2026-12-29 09:33:12  INFO       upload_to_archive.py |  uploading 06_ Truckin _ Stuck Inside Of Mobile _ Bird Song.mp3:  12%|█▏        | 5/42 [00:01<00:09,  3.83MiB/s]
+2026-12-29 09:33:14  INFO       upload_to_archive.py |  uploading 06_ Truckin _ Stuck Inside Of Mobile _ Bird Song.mp3:  14%|█▍        | 6/42 [00:02<00:12,  2.81MiB/s]
+2026-12-29 09:33:15  INFO       upload_to_archive.py |  uploading 06_ Truckin _ Stuck Inside Of Mobile _ Bird Song.mp3:  17%|█▋        | 7/42 [00:03<00:28,  1.24MiB/s]
+2026-12-29 09:33:15  INFO       upload_to_archive.py |  uploading 06_ Truckin _ Stuck Inside Of Mobile _ Bird Song.mp3:  19%|█▉        | 8/42 [00:04<00:24,  1.40MiB/s]
+2026-12-29 09:33:16  INFO       upload_to_archive.py |  uploading 06_ Truckin _ Stuck Inside Of Mobile _ Bird Song.mp3:  21%|██▏       | 9/42 [00:04<00:21,  1.57MiB/s]
+2026-12-29 09:33:16  INFO       upload_to_archive.py |  uploading 06_ Truckin _ Stuck Inside Of Mobile _ Bird Song.mp3:  24%|██▍       | 10/42 [00:05<00:20,  1.58MiB/s]
+2026-12-29 09:33:17  INFO       upload_to_archive.py |  uploading 06_ Truckin _ Stuck Inside Of Mobile _ Bird Song.mp3:  26%|██▌       | 11/42 [00:06<00:19,  1.59MiB/s]
+2026-12-29 09:33:18  INFO       upload_to_archive.py |  uploading 06_ Truckin _ Stuck Inside Of Mobile _ Bird Song.mp3:  29%|██▊       | 12/42 [00:07<00:21,  1.38MiB/s]
+2026-12-29 09:33:19  INFO       upload_to_archive.py |  uploading 06_ Truckin _ Stuck Inside Of Mobile _ Bird Song.mp3:  31%|███       | 13/42 [00:07<00:22,  1.30MiB/s]
+2026-12-29 09:33:21  INFO       upload_to_archive.py |  uploading 06_ Truckin _ Stuck Inside Of Mobile _ Bird Song.mp3:  33%|███▎      | 14/42 [00:08<00:24,  1.16MiB/s]
+2026-12-29 09:33:23  INFO       upload_to_archive.py |  uploading 06_ Truckin _ Stuck Inside Of Mobile _ Bird Song.mp3:  36%|███▌      | 15/42 [00:10<00:30,  1.12s/MiB]
+2026-12-29 09:33:25  INFO       upload_to_archive.py |  uploading 06_ Truckin _ Stuck Inside Of Mobile _ Bird Song.mp3:  38%|███▊      | 16/42 [00:12<00:34,  1.34s/MiB]
+2026-12-29 09:33:26  INFO       upload_to_archive.py |  uploading 06_ Truckin _ Stuck Inside Of Mobile _ Bird Song.mp3:  40%|████      | 17/42 [00:14<00:38,  1.55s/MiB]
+2026-12-29 09:33:27  INFO       upload_to_archive.py |  uploading 06_ Truckin _ Stuck Inside Of Mobile _ Bird Song.mp3:  43%|████▎     | 18/42 [00:15<00:34,  1.43s/MiB]
+2026-12-29 09:33:28  INFO       upload_to_archive.py |  uploading 06_ Truckin _ Stuck Inside Of Mobile _ Bird Song.mp3:  45%|████▌     | 19/42 [00:16<00:29,  1.27s/MiB]
+2026-12-29 09:33:28  INFO       upload_to_archive.py |  uploading 06_ Truckin _ Stuck Inside Of Mobile _ Bird Song.mp3:  48%|████▊     | 20/42 [00:17<00:24,  1.11s/MiB]
+2026-12-29 09:33:29  INFO       upload_to_archive.py |  uploading 06_ Truckin _ Stuck Inside Of Mobile _ Bird Song.mp3:  50%|█████     | 21/42 [00:18<00:20,  1.03MiB/s]
+2026-12-29 09:33:30  INFO       upload_to_archive.py |  uploading 06_ Truckin _ Stuck Inside Of Mobile _ Bird Song.mp3:  52%|█████▏    | 22/42 [00:18<00:18,  1.08MiB/s]
+2026-12-29 09:33:31  INFO       upload_to_archive.py |  uploading 06_ Truckin _ Stuck Inside Of Mobile _ Bird Song.mp3:  55%|█████▍    | 23/42 [00:19<00:16,  1.17MiB/s]
+2026-12-29 09:33:32  INFO       upload_to_archive.py |  uploading 06_ Truckin _ Stuck Inside Of Mobile _ Bird Song.mp3:  57%|█████▋    | 24/42 [00:20<00:15,  1.15MiB/s]
+2026-12-29 09:33:32  INFO       upload_to_archive.py |  uploading 06_ Truckin _ Stuck Inside Of Mobile _ Bird Song.mp3:  60%|█████▉    | 25/42 [00:21<00:14,  1.17MiB/s]
+2026-12-29 09:33:33  INFO       upload_to_archive.py |  uploading 06_ Truckin _ Stuck Inside Of Mobile _ Bird Song.mp3:  62%|██████▏   | 26/42 [00:21<00:13,  1.23MiB/s]
+2026-12-29 09:33:34  INFO       upload_to_archive.py |  uploading 06_ Truckin _ Stuck Inside Of Mobile _ Bird Song.mp3:  64%|██████▍   | 27/42 [00:22<00:11,  1.28MiB/s]
+2026-12-29 09:33:35  INFO       upload_to_archive.py |  uploading 06_ Truckin _ Stuck Inside Of Mobile _ Bird Song.mp3:  67%|██████▋   | 28/42 [00:23<00:11,  1.25MiB/s]
+2026-12-29 09:33:35  INFO       upload_to_archive.py |  uploading 06_ Truckin _ Stuck Inside Of Mobile _ Bird Song.mp3:  69%|██████▉   | 29/42 [00:24<00:10,  1.28MiB/s]
+2026-12-29 09:33:36  INFO       upload_to_archive.py |  uploading 06_ Truckin _ Stuck Inside Of Mobile _ Bird Song.mp3:  71%|███████▏  | 30/42 [00:24<00:09,  1.31MiB/s]
+2026-12-29 09:33:37  INFO       upload_to_archive.py |  uploading 06_ Truckin _ Stuck Inside Of Mobile _ Bird Song.mp3:  74%|███████▍  | 31/42 [00:25<00:08,  1.23MiB/s]
+2026-12-29 09:33:38  INFO       upload_to_archive.py |  uploading 06_ Truckin _ Stuck Inside Of Mobile _ Bird Song.mp3:  76%|███████▌  | 32/42 [00:26<00:08,  1.21MiB/s]
+2026-12-29 09:33:39  INFO       upload_to_archive.py |  uploading 06_ Truckin _ Stuck Inside Of Mobile _ Bird Song.mp3:  79%|███████▊  | 33/42 [00:27<00:07,  1.24MiB/s]
+2026-12-29 09:33:39  INFO       upload_to_archive.py |  uploading 06_ Truckin _ Stuck Inside Of Mobile _ Bird Song.mp3:  81%|████████  | 34/42 [00:28<00:06,  1.29MiB/s]
+2026-12-29 09:33:40  INFO       upload_to_archive.py |  uploading 06_ Truckin _ Stuck Inside Of Mobile _ Bird Song.mp3:  83%|████████▎ | 35/42 [00:28<00:05,  1.35MiB/s]
+2026-12-29 09:33:40  INFO       upload_to_archive.py |  uploading 06_ Truckin _ Stuck Inside Of Mobile _ Bird Song.mp3:  86%|████████▌ | 36/42 [00:29<00:04,  1.43MiB/s]
+2026-12-29 09:33:41  INFO       upload_to_archive.py |  uploading 06_ Truckin _ Stuck Inside Of Mobile _ Bird Song.mp3:  88%|████████▊ | 37/42 [00:30<00:03,  1.48MiB/s]
+2026-12-29 09:33:42  INFO       upload_to_archive.py |  uploading 06_ Truckin _ Stuck Inside Of Mobile _ Bird Song.mp3:  90%|█████████ | 38/42 [00:30<00:02,  1.52MiB/s]
+2026-12-29 09:33:42  INFO       upload_to_archive.py |  uploading 06_ Truckin _ Stuck Inside Of Mobile _ Bird Song.mp3:  93%|█████████▎| 39/42 [00:31<00:01,  1.54MiB/s]
+2026-12-29 09:33:43  INFO       upload_to_archive.py |  uploading 06_ Truckin _ Stuck Inside Of Mobile _ Bird Song.mp3:  95%|█████████▌| 40/42 [00:31<00:01,  1.60MiB/s]
+2026-12-29 09:33:44  INFO       upload_to_archive.py |  uploading 06_ Truckin _ Stuck Inside Of Mobile _ Bird Song.mp3:  98%|█████████▊| 41/42 [00:32<00:00,  1.67MiB/s]
+2026-12-29 09:33:44  INFO       upload_to_archive.py |  uploading 06_ Truckin _ Stuck Inside Of Mobile _ Bird Song.mp3: 100%|██████████| 42/42 [00:33<00:00,  1.53MiB/s]
+2026-12-29 09:33:44  INFO       upload_to_archive.py |  uploading 06_ Truckin _ Stuck Inside Of Mobile _ Bird Song.mp3: 100%|██████████| 42/42 [00:33<00:00,  1.26MiB/s]
+2026-12-29 09:33:46  INFO       upload_to_archive.py | 
+2026-12-29 09:33:47  INFO       upload_to_archive.py |  uploading 07_ W.S. Walcott Medicine Show.mp3:   0%|          | 0/6 [00:00<?, ?MiB/s]
+2026-12-29 09:33:47  INFO       upload_to_archive.py |  uploading 07_ W.S. Walcott Medicine Show.mp3:  17%|█▋        | 1/6 [00:00<00:04,  1.16MiB/s]
+2026-12-29 09:33:48  INFO       upload_to_archive.py |  uploading 07_ W.S. Walcott Medicine Show.mp3:  33%|███▎      | 2/6 [00:01<00:02,  1.79MiB/s]
+2026-12-29 09:33:49  INFO       upload_to_archive.py |  uploading 07_ W.S. Walcott Medicine Show.mp3:  50%|█████     | 3/6 [00:01<00:01,  1.81MiB/s]
+2026-12-29 09:33:50  INFO       upload_to_archive.py |  uploading 07_ W.S. Walcott Medicine Show.mp3:  67%|██████▋   | 4/6 [00:02<00:01,  1.46MiB/s]
+2026-12-29 09:33:50  INFO       upload_to_archive.py |  uploading 07_ W.S. Walcott Medicine Show.mp3:  83%|████████▎ | 5/6 [00:03<00:00,  1.23MiB/s]
+2026-12-29 09:33:50  INFO       upload_to_archive.py |  uploading 07_ W.S. Walcott Medicine Show.mp3: 100%|██████████| 6/6 [00:04<00:00,  1.35MiB/s]
+2026-12-29 09:33:50  INFO       upload_to_archive.py |  uploading 07_ W.S. Walcott Medicine Show.mp3: 100%|██████████| 6/6 [00:04<00:00,  1.40MiB/s]
+2026-12-29 09:33:56  INFO       upload_to_archive.py | 
+2026-12-29 09:33:58  INFO       upload_to_archive.py |  uploading 08_ They Love Each Other _ Cumberland Blues.mp3:   0%|          | 0/30 [00:00<?, ?MiB/s]
+2026-12-29 09:33:58  INFO       upload_to_archive.py |  uploading 08_ They Love Each Other _ Cumberland Blues.mp3:   3%|▎         | 1/30 [00:01<00:55,  1.90s/MiB]
+2026-12-29 09:33:58  INFO       upload_to_archive.py |  uploading 08_ They Love Each Other _ Cumberland Blues.mp3:  10%|█         | 3/30 [00:02<00:14,  1.86MiB/s]
+2026-12-29 09:33:58  INFO       upload_to_archive.py |  uploading 08_ They Love Each Other _ Cumberland Blues.mp3:  17%|█▋        | 5/30 [00:02<00:08,  3.01MiB/s]
+2026-12-29 09:33:58  INFO       upload_to_archive.py |  uploading 08_ They Love Each Other _ Cumberland Blues.mp3:  20%|██        | 6/30 [00:02<00:06,  3.70MiB/s]
+2026-12-29 09:33:59  INFO       upload_to_archive.py |  uploading 08_ They Love Each Other _ Cumberland Blues.mp3:  23%|██▎       | 7/30 [00:02<00:06,  3.59MiB/s]
+2026-12-29 09:33:59  INFO       upload_to_archive.py |  uploading 08_ They Love Each Other _ Cumberland Blues.mp3:  27%|██▋       | 8/30 [00:02<00:06,  3.63MiB/s]
+2026-12-29 09:34:00  INFO       upload_to_archive.py |  uploading 08_ They Love Each Other _ Cumberland Blues.mp3:  30%|███       | 9/30 [00:03<00:06,  3.36MiB/s]
+2026-12-29 09:34:01  INFO       upload_to_archive.py |  uploading 08_ They Love Each Other _ Cumberland Blues.mp3:  33%|███▎      | 10/30 [00:03<00:07,  2.52MiB/s]
+2026-12-29 09:34:01  INFO       upload_to_archive.py |  uploading 08_ They Love Each Other _ Cumberland Blues.mp3:  37%|███▋      | 11/30 [00:04<00:09,  1.97MiB/s]
+2026-12-29 09:34:02  INFO       upload_to_archive.py |  uploading 08_ They Love Each Other _ Cumberland Blues.mp3:  40%|████      | 12/30 [00:05<00:09,  1.98MiB/s]
+2026-12-29 09:34:02  INFO       upload_to_archive.py |  uploading 08_ They Love Each Other _ Cumberland Blues.mp3:  43%|████▎     | 13/30 [00:05<00:08,  1.98MiB/s]
+2026-12-29 09:34:03  INFO       upload_to_archive.py |  uploading 08_ They Love Each Other _ Cumberland Blues.mp3:  47%|████▋     | 14/30 [00:06<00:07,  2.02MiB/s]
+2026-12-29 09:34:03  INFO       upload_to_archive.py |  uploading 08_ They Love Each Other _ Cumberland Blues.mp3:  50%|█████     | 15/30 [00:06<00:08,  1.86MiB/s]
+2026-12-29 09:34:04  INFO       upload_to_archive.py |  uploading 08_ They Love Each Other _ Cumberland Blues.mp3:  53%|█████▎    | 16/30 [00:07<00:07,  1.79MiB/s]
+2026-12-29 09:34:04  INFO       upload_to_archive.py |  uploading 08_ They Love Each Other _ Cumberland Blues.mp3:  57%|█████▋    | 17/30 [00:08<00:07,  1.77MiB/s]
+2026-12-29 09:34:05  INFO       upload_to_archive.py |  uploading 08_ They Love Each Other _ Cumberland Blues.mp3:  60%|██████    | 18/30 [00:08<00:06,  1.78MiB/s]
+2026-12-29 09:34:05  INFO       upload_to_archive.py |  uploading 08_ They Love Each Other _ Cumberland Blues.mp3:  63%|██████▎   | 19/30 [00:09<00:06,  1.80MiB/s]
+2026-12-29 09:34:06  INFO       upload_to_archive.py |  uploading 08_ They Love Each Other _ Cumberland Blues.mp3:  67%|██████▋   | 20/30 [00:09<00:05,  1.84MiB/s]
+2026-12-29 09:34:07  INFO       upload_to_archive.py |  uploading 08_ They Love Each Other _ Cumberland Blues.mp3:  70%|███████   | 21/30 [00:10<00:05,  1.71MiB/s]
+2026-12-29 09:34:07  INFO       upload_to_archive.py |  uploading 08_ They Love Each Other _ Cumberland Blues.mp3:  73%|███████▎  | 22/30 [00:10<00:04,  1.64MiB/s]
+2026-12-29 09:34:08  INFO       upload_to_archive.py |  uploading 08_ They Love Each Other _ Cumberland Blues.mp3:  77%|███████▋  | 23/30 [00:11<00:04,  1.63MiB/s]
+2026-12-29 09:34:09  INFO       upload_to_archive.py |  uploading 08_ They Love Each Other _ Cumberland Blues.mp3:  80%|████████  | 24/30 [00:12<00:03,  1.67MiB/s]
+2026-12-29 09:34:09  INFO       upload_to_archive.py |  uploading 08_ They Love Each Other _ Cumberland Blues.mp3:  83%|████████▎ | 25/30 [00:12<00:02,  1.69MiB/s]
+2026-12-29 09:34:10  INFO       upload_to_archive.py |  uploading 08_ They Love Each Other _ Cumberland Blues.mp3:  87%|████████▋ | 26/30 [00:13<00:02,  1.74MiB/s]
+2026-12-29 09:34:10  INFO       upload_to_archive.py |  uploading 08_ They Love Each Other _ Cumberland Blues.mp3:  90%|█████████ | 27/30 [00:13<00:01,  1.80MiB/s]
+2026-12-29 09:34:11  INFO       upload_to_archive.py |  uploading 08_ They Love Each Other _ Cumberland Blues.mp3:  93%|█████████▎| 28/30 [00:14<00:01,  1.86MiB/s]
+2026-12-29 09:34:11  INFO       upload_to_archive.py |  uploading 08_ They Love Each Other _ Cumberland Blues.mp3:  97%|█████████▋| 29/30 [00:14<00:00,  1.95MiB/s]
+2026-12-29 09:34:11  INFO       upload_to_archive.py |  uploading 08_ They Love Each Other _ Cumberland Blues.mp3: 100%|██████████| 30/30 [00:14<00:00,  2.40MiB/s]
+2026-12-29 09:34:11  INFO       upload_to_archive.py |  uploading 08_ They Love Each Other _ Cumberland Blues.mp3: 100%|██████████| 30/30 [00:14<00:00,  2.01MiB/s]
+2026-12-29 09:34:13  INFO       upload_to_archive.py | 
+2026-12-29 09:34:14  INFO       upload_to_archive.py |  uploading 09_ Good Times.mp3:   0%|          | 0/10 [00:00<?, ?MiB/s]
+2026-12-29 09:34:14  INFO       upload_to_archive.py |  uploading 09_ Good Times.mp3:  10%|█         | 1/10 [00:00<00:06,  1.29MiB/s]
+2026-12-29 09:34:14  INFO       upload_to_archive.py |  uploading 09_ Good Times.mp3:  30%|███       | 3/10 [00:00<00:01,  3.75MiB/s]
+2026-12-29 09:34:14  INFO       upload_to_archive.py |  uploading 09_ Good Times.mp3:  40%|████      | 4/10 [00:01<00:01,  3.98MiB/s]
+2026-12-29 09:34:15  INFO       upload_to_archive.py |  uploading 09_ Good Times.mp3:  50%|█████     | 5/10 [00:01<00:01,  4.28MiB/s]
+2026-12-29 09:34:15  INFO       upload_to_archive.py |  uploading 09_ Good Times.mp3:  60%|██████    | 6/10 [00:01<00:01,  3.17MiB/s]
+2026-12-29 09:34:16  INFO       upload_to_archive.py |  uploading 09_ Good Times.mp3:  70%|███████   | 7/10 [00:02<00:01,  2.62MiB/s]
+2026-12-29 09:34:16  INFO       upload_to_archive.py |  uploading 09_ Good Times.mp3:  80%|████████  | 8/10 [00:02<00:00,  2.24MiB/s]
+2026-12-29 09:34:17  INFO       upload_to_archive.py |  uploading 09_ Good Times.mp3:  90%|█████████ | 9/10 [00:03<00:00,  2.10MiB/s]
+2026-12-29 09:34:17  INFO       upload_to_archive.py |  uploading 09_ Good Times.mp3: 100%|██████████| 10/10 [00:03<00:00,  2.70MiB/s]
+2026-12-29 09:34:17  INFO       upload_to_archive.py |  uploading 09_ Good Times.mp3: 100%|██████████| 10/10 [00:03<00:00,  2.74MiB/s]
+2026-12-29 09:35:22  INFO       upload_to_archive.py | 2026-12-14 — Danktuary Studios
+2026-12-29 09:35:22  INFO       upload_to_archive.py |   deadweight-2026-12-14-danktuary-studios: 0 file(s) already confirmed, uploading 7 file(s)...
+2026-12-29 09:35:22  INFO       upload_to_archive.py | 
+2026-12-29 09:35:23  INFO       upload_to_archive.py |  uploading 01_ Brown Eyed Women.mp3:   0%|          | 0/9 [00:00<?, ?MiB/s]
+2026-12-29 09:35:23  INFO       upload_to_archive.py |  uploading 01_ Brown Eyed Women.mp3:  11%|█         | 1/9 [00:01<00:08,  1.07s/MiB]
+2026-12-29 09:35:23  INFO       upload_to_archive.py |  uploading 01_ Brown Eyed Women.mp3:  22%|██▏       | 2/9 [00:01<00:03,  1.85MiB/s]
+2026-12-29 09:35:24  INFO       upload_to_archive.py |  uploading 01_ Brown Eyed Women.mp3:  44%|████▍     | 4/9 [00:01<00:01,  3.73MiB/s]
+2026-12-29 09:35:24  INFO       upload_to_archive.py |  uploading 01_ Brown Eyed Women.mp3:  56%|█████▌    | 5/9 [00:01<00:00,  4.19MiB/s]
+2026-12-29 09:35:24  INFO       upload_to_archive.py |  uploading 01_ Brown Eyed Women.mp3:  67%|██████▋   | 6/9 [00:01<00:00,  3.60MiB/s]
+2026-12-29 09:35:25  INFO       upload_to_archive.py |  uploading 01_ Brown Eyed Women.mp3:  78%|███████▊  | 7/9 [00:02<00:00,  3.43MiB/s]
+2026-12-29 09:35:25  INFO       upload_to_archive.py |  uploading 01_ Brown Eyed Women.mp3:  89%|████████▉ | 8/9 [00:02<00:00,  3.19MiB/s]
+2026-12-29 09:35:25  INFO       upload_to_archive.py |  uploading 01_ Brown Eyed Women.mp3: 100%|██████████| 9/9 [00:02<00:00,  3.45MiB/s]
+2026-12-29 09:35:25  INFO       upload_to_archive.py |  uploading 01_ Brown Eyed Women.mp3: 100%|██████████| 9/9 [00:02<00:00,  3.09MiB/s]
+2026-12-29 09:35:59  INFO       upload_to_archive.py | 
+2026-12-29 09:36:00  INFO       upload_to_archive.py |  uploading 02_ The Shape I'm In.mp3:   0%|          | 0/6 [00:00<?, ?MiB/s]
+2026-12-29 09:36:01  INFO       upload_to_archive.py |  uploading 02_ The Shape I'm In.mp3:  17%|█▋        | 1/6 [00:01<00:07,  1.44s/MiB]
+2026-12-29 09:36:02  INFO       upload_to_archive.py |  uploading 02_ The Shape I'm In.mp3:  33%|███▎      | 2/6 [00:02<00:04,  1.13s/MiB]
+2026-12-29 09:36:03  INFO       upload_to_archive.py |  uploading 02_ The Shape I'm In.mp3:  50%|█████     | 3/6 [00:03<00:03,  1.01s/MiB]
+2026-12-29 09:36:03  INFO       upload_to_archive.py |  uploading 02_ The Shape I'm In.mp3:  67%|██████▋   | 4/6 [00:04<00:01,  1.08MiB/s]
+2026-12-29 09:36:04  INFO       upload_to_archive.py |  uploading 02_ The Shape I'm In.mp3:  83%|████████▎ | 5/6 [00:04<00:00,  1.20MiB/s]
+2026-12-29 09:36:04  INFO       upload_to_archive.py |  uploading 02_ The Shape I'm In.mp3: 100%|██████████| 6/6 [00:05<00:00,  1.44MiB/s]
+2026-12-29 09:36:04  INFO       upload_to_archive.py |  uploading 02_ The Shape I'm In.mp3: 100%|██████████| 6/6 [00:05<00:00,  1.18MiB/s]
+2026-12-29 09:36:06  INFO       upload_to_archive.py | 
+2026-12-29 09:36:07  INFO       upload_to_archive.py |  uploading 03_ Truckin _ Stuck Inside of Mobile _ Bird Song.mp3:   0%|          | 0/53 [00:00<?, ?MiB/s]
+2026-12-29 09:36:07  INFO       upload_to_archive.py |  uploading 03_ Truckin _ Stuck Inside of Mobile _ Bird Song.mp3:   2%|▏         | 1/53 [00:00<00:38,  1.34MiB/s]
+2026-12-29 09:36:08  INFO       upload_to_archive.py |  uploading 03_ Truckin _ Stuck Inside of Mobile _ Bird Song.mp3:   4%|▍         | 2/53 [00:00<00:20,  2.44MiB/s]
+2026-12-29 09:36:08  INFO       upload_to_archive.py |  uploading 03_ Truckin _ Stuck Inside of Mobile _ Bird Song.mp3:   6%|▌         | 3/53 [00:01<00:18,  2.77MiB/s]
+2026-12-29 09:36:09  INFO       upload_to_archive.py |  uploading 03_ Truckin _ Stuck Inside of Mobile _ Bird Song.mp3:   8%|▊         | 4/53 [00:01<00:18,  2.62MiB/s]
+2026-12-29 09:36:09  INFO       upload_to_archive.py |  uploading 03_ Truckin _ Stuck Inside of Mobile _ Bird Song.mp3:   9%|▉         | 5/53 [00:02<00:22,  2.17MiB/s]
+2026-12-29 09:36:10  INFO       upload_to_archive.py |  uploading 03_ Truckin _ Stuck Inside of Mobile _ Bird Song.mp3:  11%|█▏        | 6/53 [00:02<00:24,  1.92MiB/s]
+2026-12-29 09:36:10  INFO       upload_to_archive.py |  uploading 03_ Truckin _ Stuck Inside of Mobile _ Bird Song.mp3:  13%|█▎        | 7/53 [00:03<00:23,  1.95MiB/s]
+2026-12-29 09:36:11  INFO       upload_to_archive.py |  uploading 03_ Truckin _ Stuck Inside of Mobile _ Bird Song.mp3:  15%|█▌        | 8/53 [00:03<00:22,  1.98MiB/s]
+2026-12-29 09:36:11  INFO       upload_to_archive.py |  uploading 03_ Truckin _ Stuck Inside of Mobile _ Bird Song.mp3:  17%|█▋        | 9/53 [00:04<00:22,  1.95MiB/s]
+2026-12-29 09:36:12  INFO       upload_to_archive.py |  uploading 03_ Truckin _ Stuck Inside of Mobile _ Bird Song.mp3:  19%|█▉        | 10/53 [00:05<00:24,  1.75MiB/s]
+2026-12-29 09:36:13  INFO       upload_to_archive.py |  uploading 03_ Truckin _ Stuck Inside of Mobile _ Bird Song.mp3:  21%|██        | 11/53 [00:05<00:24,  1.68MiB/s]
+2026-12-29 09:36:14  INFO       upload_to_archive.py |  uploading 03_ Truckin _ Stuck Inside of Mobile _ Bird Song.mp3:  23%|██▎       | 12/53 [00:06<00:29,  1.38MiB/s]
+2026-12-29 09:36:15  INFO       upload_to_archive.py |  uploading 03_ Truckin _ Stuck Inside of Mobile _ Bird Song.mp3:  25%|██▍       | 13/53 [00:07<00:33,  1.20MiB/s]
+2026-12-29 09:36:16  INFO       upload_to_archive.py |  uploading 03_ Truckin _ Stuck Inside of Mobile _ Bird Song.mp3:  26%|██▋       | 14/53 [00:08<00:33,  1.16MiB/s]
+2026-12-29 09:36:17  INFO       upload_to_archive.py |  uploading 03_ Truckin _ Stuck Inside of Mobile _ Bird Song.mp3:  28%|██▊       | 15/53 [00:09<00:32,  1.17MiB/s]
+2026-12-29 09:36:17  INFO       upload_to_archive.py |  uploading 03_ Truckin _ Stuck Inside of Mobile _ Bird Song.mp3:  30%|███       | 16/53 [00:10<00:29,  1.24MiB/s]
+2026-12-29 09:36:18  INFO       upload_to_archive.py |  uploading 03_ Truckin _ Stuck Inside of Mobile _ Bird Song.mp3:  32%|███▏      | 17/53 [00:10<00:27,  1.31MiB/s]
+2026-12-29 09:36:19  INFO       upload_to_archive.py |  uploading 03_ Truckin _ Stuck Inside of Mobile _ Bird Song.mp3:  34%|███▍      | 18/53 [00:11<00:28,  1.22MiB/s]
+2026-12-29 09:36:20  INFO       upload_to_archive.py |  uploading 03_ Truckin _ Stuck Inside of Mobile _ Bird Song.mp3:  36%|███▌      | 19/53 [00:12<00:29,  1.15MiB/s]
+2026-12-29 09:36:22  INFO       upload_to_archive.py |  uploading 03_ Truckin _ Stuck Inside of Mobile _ Bird Song.mp3:  38%|███▊      | 20/53 [00:13<00:30,  1.07MiB/s]
+2026-12-29 09:36:23  INFO       upload_to_archive.py |  uploading 03_ Truckin _ Stuck Inside of Mobile _ Bird Song.mp3:  40%|███▉      | 21/53 [00:15<00:34,  1.08s/MiB]
+2026-12-29 09:36:24  INFO       upload_to_archive.py |  uploading 03_ Truckin _ Stuck Inside of Mobile _ Bird Song.mp3:  42%|████▏     | 22/53 [00:16<00:33,  1.09s/MiB]
+2026-12-29 09:36:26  INFO       upload_to_archive.py |  uploading 03_ Truckin _ Stuck Inside of Mobile _ Bird Song.mp3:  43%|████▎     | 23/53 [00:18<00:36,  1.21s/MiB]
+2026-12-29 09:36:27  INFO       upload_to_archive.py |  uploading 03_ Truckin _ Stuck Inside of Mobile _ Bird Song.mp3:  45%|████▌     | 24/53 [00:19<00:39,  1.37s/MiB]
+2026-12-29 09:36:28  INFO       upload_to_archive.py |  uploading 03_ Truckin _ Stuck Inside of Mobile _ Bird Song.mp3:  47%|████▋     | 25/53 [00:20<00:36,  1.29s/MiB]
+2026-12-29 09:36:29  INFO       upload_to_archive.py |  uploading 03_ Truckin _ Stuck Inside of Mobile _ Bird Song.mp3:  49%|████▉     | 26/53 [00:21<00:31,  1.17s/MiB]
+2026-12-29 09:36:30  INFO       upload_to_archive.py |  uploading 03_ Truckin _ Stuck Inside of Mobile _ Bird Song.mp3:  51%|█████     | 27/53 [00:22<00:28,  1.08s/MiB]
+2026-12-29 09:36:31  INFO       upload_to_archive.py |  uploading 03_ Truckin _ Stuck Inside of Mobile _ Bird Song.mp3:  53%|█████▎    | 28/53 [00:23<00:25,  1.02s/MiB]
+2026-12-29 09:36:31  INFO       upload_to_archive.py |  uploading 03_ Truckin _ Stuck Inside of Mobile _ Bird Song.mp3:  55%|█████▍    | 29/53 [00:24<00:22,  1.07MiB/s]
+2026-12-29 09:36:32  INFO       upload_to_archive.py |  uploading 03_ Truckin _ Stuck Inside of Mobile _ Bird Song.mp3:  57%|█████▋    | 30/53 [00:24<00:20,  1.14MiB/s]
+2026-12-29 09:36:33  INFO       upload_to_archive.py |  uploading 03_ Truckin _ Stuck Inside of Mobile _ Bird Song.mp3:  58%|█████▊    | 31/53 [00:25<00:17,  1.22MiB/s]
+2026-12-29 09:36:33  INFO       upload_to_archive.py |  uploading 03_ Truckin _ Stuck Inside of Mobile _ Bird Song.mp3:  60%|██████    | 32/53 [00:26<00:15,  1.33MiB/s]
+2026-12-29 09:36:34  INFO       upload_to_archive.py |  uploading 03_ Truckin _ Stuck Inside of Mobile _ Bird Song.mp3:  62%|██████▏   | 33/53 [00:26<00:14,  1.34MiB/s]
+2026-12-29 09:36:35  INFO       upload_to_archive.py |  uploading 03_ Truckin _ Stuck Inside of Mobile _ Bird Song.mp3:  64%|██████▍   | 34/53 [00:27<00:13,  1.37MiB/s]
+2026-12-29 09:36:35  INFO       upload_to_archive.py |  uploading 03_ Truckin _ Stuck Inside of Mobile _ Bird Song.mp3:  66%|██████▌   | 35/53 [00:28<00:12,  1.42MiB/s]
+2026-12-29 09:36:36  INFO       upload_to_archive.py |  uploading 03_ Truckin _ Stuck Inside of Mobile _ Bird Song.mp3:  68%|██████▊   | 36/53 [00:28<00:11,  1.48MiB/s]
+2026-12-29 09:36:37  INFO       upload_to_archive.py |  uploading 03_ Truckin _ Stuck Inside of Mobile _ Bird Song.mp3:  70%|██████▉   | 37/53 [00:29<00:10,  1.54MiB/s]
+2026-12-29 09:36:38  INFO       upload_to_archive.py |  uploading 03_ Truckin _ Stuck Inside of Mobile _ Bird Song.mp3:  72%|███████▏  | 38/53 [00:30<00:10,  1.44MiB/s]
+2026-12-29 09:36:39  INFO       upload_to_archive.py |  uploading 03_ Truckin _ Stuck Inside of Mobile _ Bird Song.mp3:  74%|███████▎  | 39/53 [00:31<00:11,  1.23MiB/s]
+2026-12-29 09:36:40  INFO       upload_to_archive.py |  uploading 03_ Truckin _ Stuck Inside of Mobile _ Bird Song.mp3:  75%|███████▌  | 40/53 [00:32<00:12,  1.06MiB/s]
+2026-12-29 09:36:41  INFO       upload_to_archive.py |  uploading 03_ Truckin _ Stuck Inside of Mobile _ Bird Song.mp3:  77%|███████▋  | 41/53 [00:33<00:11,  1.03MiB/s]
+2026-12-29 09:36:42  INFO       upload_to_archive.py |  uploading 03_ Truckin _ Stuck Inside of Mobile _ Bird Song.mp3:  79%|███████▉  | 42/53 [00:34<00:10,  1.07MiB/s]
+2026-12-29 09:36:43  INFO       upload_to_archive.py |  uploading 03_ Truckin _ Stuck Inside of Mobile _ Bird Song.mp3:  81%|████████  | 43/53 [00:35<00:08,  1.12MiB/s]
+2026-12-29 09:36:44  INFO       upload_to_archive.py |  uploading 03_ Truckin _ Stuck Inside of Mobile _ Bird Song.mp3:  83%|████████▎ | 44/53 [00:36<00:08,  1.06MiB/s]
+2026-12-29 09:36:45  INFO       upload_to_archive.py |  uploading 03_ Truckin _ Stuck Inside of Mobile _ Bird Song.mp3:  85%|████████▍ | 45/53 [00:37<00:07,  1.03MiB/s]
+2026-12-29 09:36:46  INFO       upload_to_archive.py |  uploading 03_ Truckin _ Stuck Inside of Mobile _ Bird Song.mp3:  87%|████████▋ | 46/53 [00:38<00:06,  1.04MiB/s]
+2026-12-29 09:36:46  INFO       upload_to_archive.py |  uploading 03_ Truckin _ Stuck Inside of Mobile _ Bird Song.mp3:  89%|████████▊ | 47/53 [00:39<00:05,  1.10MiB/s]
+2026-12-29 09:36:47  INFO       upload_to_archive.py |  uploading 03_ Truckin _ Stuck Inside of Mobile _ Bird Song.mp3:  91%|█████████ | 48/53 [00:39<00:04,  1.19MiB/s]
+2026-12-29 09:36:48  INFO       upload_to_archive.py |  uploading 03_ Truckin _ Stuck Inside of Mobile _ Bird Song.mp3:  92%|█████████▏| 49/53 [00:40<00:03,  1.30MiB/s]
+2026-12-29 09:36:48  INFO       upload_to_archive.py |  uploading 03_ Truckin _ Stuck Inside of Mobile _ Bird Song.mp3:  94%|█████████▍| 50/53 [00:41<00:02,  1.32MiB/s]
+2026-12-29 09:36:49  INFO       upload_to_archive.py |  uploading 03_ Truckin _ Stuck Inside of Mobile _ Bird Song.mp3:  96%|█████████▌| 51/53 [00:41<00:01,  1.32MiB/s]
+2026-12-29 09:36:49  INFO       upload_to_archive.py |  uploading 03_ Truckin _ Stuck Inside of Mobile _ Bird Song.mp3:  98%|█████████▊| 52/53 [00:43<00:00,  1.17MiB/s]
+2026-12-29 09:36:49  INFO       upload_to_archive.py |  uploading 03_ Truckin _ Stuck Inside of Mobile _ Bird Song.mp3: 100%|██████████| 53/53 [00:43<00:00,  1.58MiB/s]
+2026-12-29 09:36:49  INFO       upload_to_archive.py |  uploading 03_ Truckin _ Stuck Inside of Mobile _ Bird Song.mp3: 100%|██████████| 53/53 [00:43<00:00,  1.23MiB/s]
+2026-12-29 09:36:55  INFO       upload_to_archive.py | 
+2026-12-29 09:36:56  INFO       upload_to_archive.py |  uploading 04_ Truckin.mp3:   0%|          | 0/5 [00:00<?, ?MiB/s]
+2026-12-29 09:36:56  INFO       upload_to_archive.py |  uploading 04_ Truckin.mp3:  20%|██        | 1/5 [00:00<00:02,  1.39MiB/s]
+2026-12-29 09:36:56  INFO       upload_to_archive.py |  uploading 04_ Truckin.mp3:  60%|██████    | 3/5 [00:00<00:00,  4.38MiB/s]
+2026-12-29 09:36:56  INFO       upload_to_archive.py |  uploading 04_ Truckin.mp3: 100%|██████████| 5/5 [00:00<00:00,  6.97MiB/s]
+2026-12-29 09:36:56  INFO       upload_to_archive.py |  uploading 04_ Truckin.mp3: 100%|██████████| 5/5 [00:00<00:00,  5.21MiB/s]
+2026-12-29 09:37:04  INFO       upload_to_archive.py | 
+2026-12-29 09:37:05  INFO       upload_to_archive.py |  uploading 05_ Bird Song _ Truckin.mp3:   0%|          | 0/8 [00:00<?, ?MiB/s]
+2026-12-29 09:37:05  INFO       upload_to_archive.py |  uploading 05_ Bird Song _ Truckin.mp3:  12%|█▎        | 1/8 [00:00<00:05,  1.35MiB/s]
+2026-12-29 09:37:05  INFO       upload_to_archive.py |  uploading 05_ Bird Song _ Truckin.mp3:  38%|███▊      | 3/8 [00:00<00:01,  3.93MiB/s]
+2026-12-29 09:37:06  INFO       upload_to_archive.py |  uploading 05_ Bird Song _ Truckin.mp3:  50%|█████     | 4/8 [00:01<00:01,  3.85MiB/s]
+2026-12-29 09:37:06  INFO       upload_to_archive.py |  uploading 05_ Bird Song _ Truckin.mp3:  62%|██████▎   | 5/8 [00:01<00:00,  3.83MiB/s]
+2026-12-29 09:37:07  INFO       upload_to_archive.py |  uploading 05_ Bird Song _ Truckin.mp3:  75%|███████▌  | 6/8 [00:01<00:00,  3.15MiB/s]
+2026-12-29 09:37:07  INFO       upload_to_archive.py |  uploading 05_ Bird Song _ Truckin.mp3:  88%|████████▊ | 7/8 [00:02<00:00,  2.67MiB/s]
+2026-12-29 09:37:07  INFO       upload_to_archive.py |  uploading 05_ Bird Song _ Truckin.mp3: 100%|██████████| 8/8 [00:02<00:00,  2.66MiB/s]
+2026-12-29 09:37:07  INFO       upload_to_archive.py |  uploading 05_ Bird Song _ Truckin.mp3: 100%|██████████| 8/8 [00:02<00:00,  2.90MiB/s]
+2026-12-29 09:37:20  INFO       upload_to_archive.py | 
+2026-12-29 09:37:21  INFO       upload_to_archive.py |  uploading 06_ Bird Song _ Truckin.mp3:   0%|          | 0/8 [00:00<?, ?MiB/s]
+2026-12-29 09:37:21  INFO       upload_to_archive.py |  uploading 06_ Bird Song _ Truckin.mp3:  12%|█▎        | 1/8 [00:00<00:05,  1.27MiB/s]
+2026-12-29 09:37:21  INFO       upload_to_archive.py |  uploading 06_ Bird Song _ Truckin.mp3:  25%|██▌       | 2/8 [00:00<00:02,  2.57MiB/s]
+2026-12-29 09:37:21  INFO       upload_to_archive.py |  uploading 06_ Bird Song _ Truckin.mp3:  38%|███▊      | 3/8 [00:01<00:01,  2.86MiB/s]
+2026-12-29 09:37:22  INFO       upload_to_archive.py |  uploading 06_ Bird Song _ Truckin.mp3:  50%|█████     | 4/8 [00:01<00:01,  3.33MiB/s]
+2026-12-29 09:37:22  INFO       upload_to_archive.py |  uploading 06_ Bird Song _ Truckin.mp3:  62%|██████▎   | 5/8 [00:01<00:00,  3.28MiB/s]
+2026-12-29 09:37:22  INFO       upload_to_archive.py |  uploading 06_ Bird Song _ Truckin.mp3:  75%|███████▌  | 6/8 [00:02<00:00,  3.03MiB/s]
+2026-12-29 09:37:22  INFO       upload_to_archive.py |  uploading 06_ Bird Song _ Truckin.mp3:  88%|████████▊ | 7/8 [00:02<00:00,  3.01MiB/s]
+2026-12-29 09:37:22  INFO       upload_to_archive.py |  uploading 06_ Bird Song _ Truckin.mp3: 100%|██████████| 8/8 [00:02<00:00,  3.37MiB/s]
+2026-12-29 09:37:22  INFO       upload_to_archive.py |  uploading 06_ Bird Song _ Truckin.mp3: 100%|██████████| 8/8 [00:02<00:00,  2.99MiB/s]
+2026-12-29 09:40:56  INFO       upload_to_archive.py | 
+2026-12-29 09:40:56  INFO       upload_to_archive.py |  uploading 07_ Walcott _ Midnight Moonlight.mp3:   0%|          | 0/16 [00:00<?, ?MiB/s]Traceback (most recent call last):
+2026-12-29 09:40:56  INFO       upload_to_archive.py |   File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\urllib3\connection.py", line 204, in _new_conn
+2026-12-29 09:40:56  INFO       upload_to_archive.py |     sock = connection.create_connection(
+2026-12-29 09:40:56  INFO       upload_to_archive.py |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-29 09:40:56  INFO       upload_to_archive.py |   File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\urllib3\util\connection.py", line 60, in create_connection
+2026-12-29 09:40:56  INFO       upload_to_archive.py |     for res in socket.getaddrinfo(host, port, family, socket.SOCK_STREAM):
+2026-12-29 09:40:56  INFO       upload_to_archive.py |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-29 09:40:56  INFO       upload_to_archive.py |   File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\socket.py", line 978, in getaddrinfo
+2026-12-29 09:40:56  INFO       upload_to_archive.py |     for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+2026-12-29 09:40:56  INFO       upload_to_archive.py |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-29 09:40:56  INFO       upload_to_archive.py | socket.gaierror: [Errno 11001] getaddrinfo failed
+2026-12-29 09:40:56  INFO       upload_to_archive.py | 
+2026-12-29 09:40:56  INFO       upload_to_archive.py | The above exception was the direct cause of the following exception:
+2026-12-29 09:40:56  INFO       upload_to_archive.py | 
+2026-12-29 09:40:56  INFO       upload_to_archive.py | Traceback (most recent call last):
+2026-12-29 09:40:56  INFO       upload_to_archive.py |   File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\urllib3\connectionpool.py", line 788, in urlopen
+2026-12-29 09:40:56  INFO       upload_to_archive.py |     response = self._make_request(
+2026-12-29 09:40:56  INFO       upload_to_archive.py |                ^^^^^^^^^^^^^^^^^^^
+2026-12-29 09:40:56  INFO       upload_to_archive.py |   File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\urllib3\connectionpool.py", line 488, in _make_request
+2026-12-29 09:40:56  INFO       upload_to_archive.py |     raise new_e
+2026-12-29 09:40:56  INFO       upload_to_archive.py |   File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\urllib3\connectionpool.py", line 464, in _make_request
+2026-12-29 09:40:56  INFO       upload_to_archive.py |     self._validate_conn(conn)
+2026-12-29 09:40:56  INFO       upload_to_archive.py |   File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\urllib3\connectionpool.py", line 1106, in _validate_conn
+2026-12-29 09:40:56  INFO       upload_to_archive.py |     conn.connect()
+2026-12-29 09:40:56  INFO       upload_to_archive.py |   File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\urllib3\connection.py", line 759, in connect
+2026-12-29 09:40:56  INFO       upload_to_archive.py |     self.sock = sock = self._new_conn()
+2026-12-29 09:40:56  INFO       upload_to_archive.py |                        ^^^^^^^^^^^^^^^^
+2026-12-29 09:40:56  INFO       upload_to_archive.py |   File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\urllib3\connection.py", line 211, in _new_conn
+2026-12-29 09:40:56  INFO       upload_to_archive.py |     raise NameResolutionError(self.host, self, e) from e
+2026-12-29 09:40:56  INFO       upload_to_archive.py | urllib3.exceptions.NameResolutionError: HTTPSConnection(host='s3.us.archive.org', port=443): Failed to resolve 's3.us.archive.org' ([Errno 11001] getaddrinfo failed)
+2026-12-29 09:40:56  INFO       upload_to_archive.py | 
+2026-12-29 09:40:56  INFO       upload_to_archive.py | The above exception was the direct cause of the following exception:
+2026-12-29 09:40:56  INFO       upload_to_archive.py | 
+2026-12-29 09:40:56  INFO       upload_to_archive.py | Traceback (most recent call last):
+2026-12-29 09:40:56  INFO       upload_to_archive.py |   File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\requests\adapters.py", line 696, in send
+2026-12-29 09:40:56  INFO       upload_to_archive.py |     resp = conn.urlopen(
+2026-12-29 09:40:56  INFO       upload_to_archive.py |            ^^^^^^^^^^^^^
+2026-12-29 09:40:56  INFO       upload_to_archive.py |   File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\urllib3\connectionpool.py", line 842, in urlopen
+2026-12-29 09:40:56  INFO       upload_to_archive.py |     retries = retries.increment(
+2026-12-29 09:40:56  INFO       upload_to_archive.py |               ^^^^^^^^^^^^^^^^^^
+2026-12-29 09:40:56  INFO       upload_to_archive.py |   File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\urllib3\util\retry.py", line 543, in increment
+2026-12-29 09:40:56  INFO       upload_to_archive.py |     raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+2026-12-29 09:40:56  INFO       upload_to_archive.py |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-29 09:40:56  INFO       upload_to_archive.py | urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='s3.us.archive.org', port=443): Max retries exceeded with url: /deadweight-2026-12-14-danktuary-studios/07_%20Walcott%20_%20Midnight%20Moonlight.mp3 (Caused by NameResolutionError("HTTPSConnection(host='s3.us.archive.org', port=443): Failed to resolve 's3.us.archive.org' ([Errno 11001] getaddrinfo failed)"))
+2026-12-29 09:40:56  INFO       upload_to_archive.py | 
+2026-12-29 09:40:56  INFO       upload_to_archive.py | During handling of the above exception, another exception occurred:
+2026-12-29 09:40:56  INFO       upload_to_archive.py | 
+2026-12-29 09:40:56  INFO       upload_to_archive.py | Traceback (most recent call last):
+2026-12-29 09:40:56  INFO       upload_to_archive.py |   File "C:\Users\Administrator\OneDrive\LoveDeep\danktuary-archive-clean\upload_to_archive.py", line 386, in <module>
+2026-12-29 09:40:56  INFO       upload_to_archive.py |     main()
+2026-12-29 09:40:56  INFO       upload_to_archive.py |   File "C:\Users\Administrator\OneDrive\LoveDeep\danktuary-archive-clean\upload_to_archive.py", line 353, in main
+2026-12-29 09:40:56  INFO       upload_to_archive.py |     confirmed_filenames, uploaded_something = upload_show(
+2026-12-29 09:40:56  INFO       upload_to_archive.py |                                               ^^^^^^^^^^^^
+2026-12-29 09:40:56  INFO       upload_to_archive.py |   File "C:\Users\Administrator\OneDrive\LoveDeep\danktuary-archive-clean\upload_to_archive.py", line 250, in upload_show
+2026-12-29 09:40:56  INFO       upload_to_archive.py |     item.upload(
+2026-12-29 09:40:56  INFO       upload_to_archive.py |   File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\internetarchive\item.py", line 1748, in upload
+2026-12-29 09:40:56  INFO       upload_to_archive.py |     resp = self.upload_file(
+2026-12-29 09:40:56  INFO       upload_to_archive.py |            ^^^^^^^^^^^^^^^^^
+2026-12-29 09:40:56  INFO       upload_to_archive.py |   File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\internetarchive\item.py", line 1481, in upload_file
+2026-12-29 09:40:56  INFO       upload_to_archive.py |     response = self.session.send(
+2026-12-29 09:40:56  INFO       upload_to_archive.py |                ^^^^^^^^^^^^^^^^^^
+2026-12-29 09:40:56  INFO       upload_to_archive.py |   File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\internetarchive\session.py", line 806, in send
+2026-12-29 09:40:56  INFO       upload_to_archive.py |     raise e
+2026-12-29 09:40:56  INFO       upload_to_archive.py |   File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\internetarchive\session.py", line 803, in send
+2026-12-29 09:40:56  INFO       upload_to_archive.py |     reraise_modify(e, e.request.url, prepend=False)  # type: ignore
+2026-12-29 09:40:56  INFO       upload_to_archive.py |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-29 09:40:56  INFO       upload_to_archive.py |   File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\internetarchive\session.py", line 800, in send
+2026-12-29 09:40:56  INFO       upload_to_archive.py |     r = super().send(request, **kwargs)
+2026-12-29 09:40:56  INFO       upload_to_archive.py |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-29 09:40:56  INFO       upload_to_archive.py |   File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\requests\sessions.py", line 784, in send
+2026-12-29 09:40:56  INFO       upload_to_archive.py |     r = adapter.send(request, **kwargs)
+2026-12-29 09:40:56  INFO       upload_to_archive.py |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-29 09:40:56  INFO       upload_to_archive.py |   File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\requests\adapters.py", line 729, in send
+2026-12-29 09:40:56  INFO       upload_to_archive.py |     raise ConnectionError(e, request=request)
+2026-12-29 09:40:56  INFO       upload_to_archive.py | requests.exceptions.ConnectionError: (MaxRetryError('HTTPSConnectionPool(host=\'s3.us.archive.org\', port=443): Max retries exceeded with url: /deadweight-2026-12-14-danktuary-studios/07_%20Walcott%20_%20Midnight%20Moonlight.mp3 (Caused by NameResolutionError("HTTPSConnection(host=\'s3.us.archive.org\', port=443): Failed to resolve \'s3.us.archive.org\' ([Errno 11001] getaddrinfo failed)"))'), 'https://s3.us.archive.org/deadweight-2026-12-14-danktuary-studios/07_%20Walcott%20_%20Midnight%20Moonlight.mp3')
+2026-12-29 09:40:56  INFO       upload_to_archive.py | 
+2026-12-29 09:40:56  INFO       upload_to_archive.py |  uploading 07_ Walcott _ Midnight Moonlight.mp3:   0%|          | 0/16 [00:00<?, ?MiB/s]
+2026-12-29 09:40:59  WARNING  upload_to_archive.py failed on attempt 1/3 (upload_to_archive.py exited with code 1). This could be Internet Archive's rate limiter, or something else -- the retry can't tell the difference, so if it's something else it'll just fail fast again next attempt.
+2026-12-29 09:40:59  INFO     Waiting 3600 seconds before retrying...
+2026-12-29 09:41:29  WARNING  Cancelled: Cancelled during upload retry wait.
+2026-12-29 09:41:31  INFO     ==================================================
+2026-12-29 09:41:31  INFO       DankApp Database Update
+2026-12-29 09:41:31  INFO     ==================================================
+2026-12-29 09:41:31  INFO     Working directory: C:\Users\Administrator\OneDrive\LoveDeep\danktuary-archive-clean
+2026-12-29 09:41:31  INFO     [1/9] Scan files...
+2026-12-29 09:41:33  INFO       scanner.py | Let's a-gooooo!
+2026-12-29 09:41:33  INFO       scanner.py | Loaded 6714 existing row(s); 5171 file(s) already catalogued and will be skipped.
+2026-12-29 09:41:33  INFO       scanner.py | Found extra column(s) in band_archive.csv added by another script: ['OneDrive Share URL']. Preserving them.
+2026-12-29 09:41:33  INFO       scanner.py | No changes - the archive is already up to date.
+2026-12-29 09:41:33  INFO     [2/9] Check the scan result...
+2026-12-29 09:41:33  INFO     Check passed (0 warning(s)).
+2026-12-29 09:41:33  INFO     [3/9] Upload to Internet Archive...
+2026-12-29 09:41:33  INFO     Skipping the Internet Archive upload (as requested).
+2026-12-29 09:41:33  INFO     [4/9] Analyze data...
+2026-12-29 09:41:34  INFO       analyze.py | song_stats.csv created!
+2026-12-29 09:41:34  INFO     [5/9] Build metadata...
+2026-12-29 09:41:35  INFO       build_metadata.py | song_metadata.csv updated!
+2026-12-29 09:41:35  INFO     [6/9] Fill missing artists...
+2026-12-29 09:41:35  INFO     No missing artists.
+2026-12-29 09:41:35  INFO     [7/9] Generate share links...
+2026-12-29 09:41:42  INFO       generate_share_links.py | Found 1 folders to generate share links for.
+2026-12-29 09:41:42  INFO       generate_share_links.py |   Processing: LoveDeep/Audio Recordings/Jam Session Recordings 2021-/2026/2026-12-28 _ Jam Session
+2026-12-29 09:41:42  INFO       generate_share_links.py |     ✓ https://1drv.ms/f/c/436f797b4dd480a3/IgAcoNqjXEhcTq9HUZDIftiXASGCs_CYZjE4AR7900R5Ki4
+2026-12-29 09:41:42  INFO       generate_share_links.py | 
+2026-12-29 09:41:42  INFO       generate_share_links.py | Done. 1 share links written to band_archive.csv.
+2026-12-29 09:41:42  INFO     [8/9] Final check before push...
+2026-12-29 09:41:42  INFO     Check passed (0 warning(s)).
+2026-12-29 09:41:42  INFO     [9/9] Commit and push...
+2026-12-29 09:41:43  INFO     Changes detected. Committing...
+2026-12-29 09:41:44  INFO     Pushing to GitHub...
+2026-12-29 09:41:48  INFO     Done! Streamlit Cloud will redeploy automatically in a minute or two.
+2026-12-29 09:41:48  INFO     Pipeline finished successfully.
+2026-12-29 09:41:48  INFO       Scan: no changes
+2026-12-29 09:41:48  INFO       Upload: skipped
+2026-12-29 09:41:48  INFO       Data check: passed with 0 warning(s).
+2026-12-29 09:41:48  INFO       Git: pushed commit e6dd0e4
+2026-12-29 09:41:48  INFO       Took 17s.
